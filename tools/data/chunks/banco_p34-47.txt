@@ -1,0 +1,426 @@
+@page 34
+186. Mach trim system:
+a. Provides stability at mach numbers above .615.
+b. Adjusts the elevators with respect to the stabilizer as airspeed increases.
+c. The Mach trim actuator repositions the elevator feel and centering unit which adjusts the control column neutral position.
+d. All of the answers are correct.
+m: d
+187. What flap setting are required for the auto slat to function?
+a. 1, 2 or 5
+b. 1, 5 or 15
+c. 5, 15 or 30
+d. any flap setting.
+m: a
+188. As the airplane approaches stall angle, the auto slat system causes the slats automatically to drive to the:
+a. up position.
+b. full extended position.
+c. intermediate postion.
+d. extend position.
+m: b
+189. System A pressure to the rudder PCU is reduced at what airspeed?
+a. 125 kts
+b. 135 kts
+c. 145 kts
+d. 155 kts
+m: b
+190. The number of ground spoilers on each wing is:
+a. Two.
+b. Three.
+c. Four.
+d. Six.
+m: a
+@page 35
+## Flight Instruments, Displays
+191. The decision height or minimum altitude reference display on the CDS is set:
+a. automatically when the approach is selected.
+b. independently by each pilot using left or right EFIS control panel.
+c. by entering the desired DH on the FMC CDU APPROACH REFERENCE page.
+d. by using the DH selector knob on the forward instrument panel.
+192. With the CONTROL PANEL Select Switch on the Displays Source Panel in the BOTH ON 2 position:
+a. the selected EFIS control panel provides input for both sets of pilots displays.
+b. both pilot's displays are using the No. 2 symbol generator.
+c. DEU 2 controls all six display units.
+d. ADIRU inputs for both the L and R ADIRU are being received from the First Officer's pitot probe.
+193. The airplane is on the ground and the flight recorder switch is in NORMAL. The flight recorder:
+a. operates anytime electrical power is available.
+b. operates when either engine is operating.
+c. operates whenever the Battery switch is ON.
+d. Both a and b are correct.
+194. What will occur if the airplane pitch attitude reaches the pitch limit indicator when the flaps are not up?
+a. The airplane stalls.
+b. The airplane will experience initial stall buffet.
+c. Stick shaker activation for existing flight conditions.
+d. The stick nudger pushes the control column forward.
+195. A scaled representation at a holding pattern is displayed when:
+a. a selected range is 80 NM or less and the airplane is within 3 minutes of the holding fix.
+b. a selected range is 160 NM or less and the airplane is within 5 minutes of the holding fix.
+c. a holding pattern is a fixed size.
+d. all of the answers are correct.
+@page 36
+196. The position trend vector segments extending from the airplane symbol on the navigation displays represent:
+a. a prediction of the airplane's position at the end of 30, 60, and 90 second intervals.
+b. a presentation of the airplane's pitch attitude.
+c. an indication of the airplane's true airspeed.
+d. All of the answers are correct.
+197. The navigation display's wind arrow with wind direction/speed is:
+a. displayed if wind magnitude is greater than 6 knots.
+b. blanked if wind speed becomes less than 5 knots.
+c. displayed only in the EHSI MAP mode.
+d. displayed only when flying an ILS approach.
+198. ROLL displayed in amber in the lower portion of the Attitude Indicator means:
+a. the airplane has exceeded 40 degrees of bank.
+b. no F/D or autopilot roll mode has been engaged.
+c. the Captain's roll attitude is more than 3 degrees in error.
+d. the Captain's and First Officer's roll angle display differ by more than 5 degrees.
+199. The First Officer observes the word PITCH displayed in amber in the lower portion of the Attitude Indicator during an ILS approach. This means:
+a. the autopilot has defaulted to CWS pitch.
+b. the glide slope is not being tracked.
+c. the Captain's and First Officer's pitch angle displays differ by more than 5 degrees.
+d. the First Officer's pitch display is more than 3 degrees in error.
+200. During an ILS approach the Crew observes the "Radio" legend and read out display turn amber and begins flashing for 3 seconds.
+a. the radio altitude data is unreliable.
+b. the airplane has descended below the selected minimum altitude.
+c. a windshear has been encountered.
+d. the airplane has descended below 1000 feet.
+201. The CDS FAULT annunciation:
+a. is displayed only in flight.
+b. is displayed only on the ground.
+c. is a dispatchable fault.
+d. is displayed after the second engine start.
+@page 37
+202. The NO VSPD flag is displayed:
+a. when all V-speeds are selected.
+b. when V1 or Vr has not been selected or is invalid.
+c. if the airspeed indicator is inoperative.
+d. prior to selecting VREF.
+203. An amber DISPLAY SOURCE annunciation indicates:
+a. the altimeter is receiving inputs from a source other than the ADIRU and should be considered unreliable unless verified by another source.
+b. a single DEU has been manually or automatically selected to drive all six display units.
+c. a non-dispatchable CDS fault has occurred.
+d. a single EFIS control panel has been manually or automatically selected as the source for all six display units.
+@page 38
+## Flight Management, Navigation
+204. Magnetic variation stored in each IRS memory is between:
+a. 70 degrees 15'N and 70 degrees 15'S.
+b. 73 degrees N and 60 degrees S.
+c. 82 degrees N and 82 degrees S.
+d. 78 degrees 25'N and 78 degrees 25'S.
+m: c
+205. LNAV will:
+a. engage if the airplane is within 3 nm of the LNAV course.
+b. arm if the airplane is on an intercept heading of 90 degrees or more regardless of distance from the LNAV course.
+c. engage if the airplane is on an intercept heading of 90 degrees or less and the intercept will occur before the active waypoint.
+d. engage if the airplane is within 3 nm of the LNAV course and / or engage if the airplane is on an intercept heading of 90 degrees or less and the intercept will occur before the active waypoint.
+m: d
+206. An acceptable required time of arrival entry found on the ACT RTA PROGRESS page 2/3 is:
+a. 10/30/45.
+b. 10304.
+c. 10/30.5.
+d. 103045B.
+m: d
+207. If an engine fails during flight:
+a. execution of the ENGINE OUT page disengages VNAV and all subsequent performance predictions are blanked.
+b. execution of the ENGINE OUT page disengages VNAV and all performance data must be reentered before VNAV can be reengaged.
+c. selecting the MOD ENGINE OUT CRZ page provides information only. The execute light does not illuminate.
+d. VNAV immediately disengages and cannot be reengaged.
+m: c
+208. Which data is available by line selecting the RTE DATA prompt on the ACT RTE LEGS page?
+a. FMC calculated speed and altitude data for each waypoint.
+b. Manually entered speed and altitude restrictions for each waypoint.
+c. ETA and forecast wind data for each cruise waypoint.
+d. All of the above are correct.
+m: c
+@page 39
+209. When an active database expires in flight:
+a. the expired database continues to be used until the active date is changed after landing.
+b. all waypoints on the ACT RTE LEGS page are deleted.
+c. only entries in the temporary data base are reliable.
+d. no entries are permitted in the temporary database.
+m: a
+210. The FMC supplies a default required navigation performance (RNP) value that:
+a. should not exceed actual navigation performance.
+b. with RNP exceeded, the message "RNP EXCEEDED" appears in the scratch pad.
+c. is shown on the POS SHIFT page 3/3 only.
+d. is used for takeoff, enroute, oceanic, terminal, and approach phases of flight.
+m: d
+211. What does the DES NOW prompt on the PATH DES page provide?
+a. It provides a DES NOW display in ACT or MOD mode.
+b. Execution allows early initiation of a SPD descent at 1000 FPM until intercepting the computed path.
+c. Execution allows early initiation of a PATH descent at 1000 FPM until intercepting the computed path.
+d. It arms the DES NOW function and extinguishes the EXEC light.
+m: c
+212. During an IRS alignment a flashing white ALIGN light indicates alignment cannot be completed due to IRS detection of:
+a. entered Lat/Long is not within 4NM of origin airport.
+b. no present position has been entered.
+c. entered Lat / Long does not pass the IRS internal comparison test.
+d. all of the answers are correct
+m: d
+213. The transition altitude of the PERF INIT page:
+a. displays 10,000 feet at FMC power up.
+b. can change if a different departure is selected with a different transition altitude.
+c. cannot be manually changed by the crew.
+d. is automatically entered when the TRIP/CRZ altitude is entered in the FMC.
+m: b
+214. Zero fuel weight is:
+a. Not normally required on the PERF INIT page.
+b. Automatically displayed if airplane gross weight is entered first and fuel on board is valid.
+c. The airplane gross weight minus reserves.
+d. None of the answers are correct.
+m: b
+@page 40
+215. After completing the FMC CDU preflight actions, you look at the POS INIT page again. The SET IRS POS line is missing. What is required?
+a. Nothing. This is a normal indication once both IRSs have transitioned to the navigation mode.
+b. Re-enter the airport of origin LAT/LONG.
+c. The alignment was not performed. Cycle the IRSs to OFF and start a new alignment, then re-enter gate LAT/LONG position.
+d. Return to ALIGN, then NAV, and enter the GPS LAT/LONG into the left or right IRS unit.
+m: a
+216. A company route (CO ROUTE):
+a. Can be entered in flight or on the ground.
+b. Can only include origin and destination airports with connecting enroute airways.
+c. Is called up from the navigation database by entering the route identifier.
+d. Is required for trip lengths in excess of 400 NM.
+m: c
+217. Which factor is not considered in the TRIP/CRZ computation?
+a. GROSS WEIGHT.
+b. COST INDEX.
+c. ORIGIN.
+d. RESERVES.
+m: d
+218. What does MOD on the RTE LEGS page indicate?
+a. The route has been altered and can not be changed.
+b. The route has been altered.
+c. The destination is MODESTO.
+d. MOD means exceedance of the minimum operational distance.
+m: b
+219. Bypass notification occurs on the RTE LEGS page when:
+a. a route discontinuity appears
+b. it is impossible for the airplane to turn and fly the course to the next waypoint.
+c. the aircrew decides to fly around the active waypoint.
+d. none of the answers are correct.
+m: b
+220. The SELECT DESIRED waypoint page:
+a. automatically appears when entering a waypoint in the scratchpad.
+b. appears anytime a unique waypoint is selected.
+c. is automatically displayed when the FMC encounters more than one location for the same waypoint name.
+d. must be used to select each waypoint along the route.
+m: c
+@page 41
+221. On the RTE page invalid VIA entries are:
+a. airways and company routes which do contain the VIA waypoint of the previous line.
+b. airways and company routes that are in the navigation database.
+c. airways or company routes that are in the performance database.
+d. airways or company routes which do not contain the TO waypoint of the previous line.
+m: d
+222. On the DEP/ARR INDEX page:
+a. selecting the OTHER DEP/ARR prompts displays information from the alternate destinations page.
+b. DEP/ARR information on the OTHER line will be desplayed for the airport entered in the scratchpad.
+c. the OTHER line is used to select a departure/arrival procedure at the alternate airport.
+d. all of the answers are correct.
+m: b
+223. Standard Instrument Departures (SIDS):
+a. will not be displayed on the Departures page until a runway is entered on the ROUTE page.
+b. are displayed on the DEPARTURE page for all airport runways.
+c. are not listed in the FMC data base.
+d. cannot be entered on the ROUTE page.
+m: b
+224. The FIX INFO page:
+a. will display radial and distance information for all waypoints worldwide.
+b. will display an ETA and DTG when a distance entered intersects the active route.
+c. can be used to enter waypoints into the active route.
+d. displays radial and distance from the fix to the airplane only when the page is intially selected.
+m: b
+225. When aligning the IRS between 78 degrees 15 minutes North and South latitude:
+a. rotate the MSU switch from OFF to ALIGN.
+b. alignment time will vary from 5 minutes to 17minutes depending on the airplane latitude.
+c. the alignment process begins when the ON DC light illuminates and the ALIGN light extinguishes.
+d. airplane present position is not a required entry.
+m: b
+@page 42
+226. The fuel quantity displayed on the PROGRESS page 1/3 is:
+a. wing tank fuel only.
+b. center tank fuel only.
+c. total fuel quantity remaining direct from the airplane fuel quantity indication system.
+d. total fuel used since engine start, based on fuel flow inputs to the FMC.
+m: c
+227. Waypoints on the RTE LEGS page can be entered and moved. This includes:
+a. adding new waypoints.
+b. deleting existing waypoints.
+c. resequencing existing waypoints.
+d. All of the answers are correct.
+m: d
+228. The purpose of the FIX INFO page is to:
+a. identify waypoint fixes for display on the navigation display.
+b. copy fix information into the route, if desired.
+c. determine ETA and DTG where a radial or distance intersects the active route.
+d. All the answers are correct.
+m: d
+229. Descend now (DES NOW):
+a. is displayed on the DES page when the page is active.
+b. on the PATH DES page, execution allows early intiation of a PATH descent at 1000 fpm until intercepting the computed path.
+c. is blank for any SPD DES page if a path descent is not available.
+d. all of the answers are correct.
+m: b
+230. To climb in the shortest horizontal distance, MAX ANGLE should be selected on this FMC page:
+a. CRZ.
+b. PROG
+c. CLB
+d. PERF
+m: c
+231. On the FMC CDU, how is the MOD CRZ CLB page automatically displayed?
+a. Entering a higher cruise altitude on the CRZ page.
+b. Pressing the CLB Mode Key during cruise.
+c. Entering a higher cruising altitude in the STEP TO line on the CRZ page.
+d. All of the answers are correct.
+m: a
+@page 43
+232. On the CRZ page, the Turbulence N1 (TURB N1):
+a. is line selected to the scratch pad on the CRZ page and transferred to the N1 LIMIT page for activation and execution.
+b. is executed on the CRZ page.
+c. displays proper N1 for turbulence penetration. The value is for reference only. It is not commanded to the A/T.
+d. is the minimum N1 commanded by the A/T during all flight conditions to ensure safe penetration
+m: c
+233. LNAV modifications include:
+a. Adding and deleting waypoints.
+b. linking discontinuities.
+c. intercepting a course.
+d. All of the answers are correct.
+m: d
+234. In the FMC, a lateral offset may be specified up to 99.9 miles. Some legs are invalid for offset. One of these is:
+a. the beginning of a flight plan waypoint.
+b. route discontinuity.
+c. a PPOS holding pattern.
+d. course change greater than 90 degrees.
+m: b
+235. During cruise, the primary FMC pages are:
+a. RTE LEGS, PROGRESS, CRZ, and INTC CRS.
+b. FMC NAV, PROGRESS, CRZ.
+c. RTE LEGS, PROGRESS and CRZ.
+d. NAV STATUS, PROGRESS, and RTE LEGS.
+m: c
+236. The Vref speeds displayed on the APPROACH REF page:
+a. cannot be updated by the aircrew.
+b. speeds are based on calculated gross weight.
+c. once selected, will not be updated unless deleted or different speed is entered.
+d. double line selection will remove the Vref speed from the airspeed display.
+m: c
+237. The HOLD page:
+a. is used to enter a holding pattern into the route.
+b. entries make route modifications, which can be erased or executed.
+c. has two versions possible.
+d. all the answers are correct.
+m: d
+@page 44
+238. The FMC Advisory Message BUFFET ALERT indicates:
+a. current conditions result in a maneuver margin less than specified.
+b. clear air turbulence has been detected in the immediate flight path.
+c. the airplane is in a partial or full stall.
+d. the airplane is well within the maneuver margin.
+m: a
+239. The FMC Alerting Message SELECT MODE AFTER RTA means:
+a. the RTA mode has been discontinued due to sequencing of the RTA waypoint.
+b. the RTA time does not fall within the earliest and latest takeoff time.
+c. the RTA mode has been discontinued because another RTA waypoint has been added to the flight plan.
+d. the RTA mode is no longer available.
+m: a
+240. After RTA waypoint entry, the displayed ETA is based on:
+a. the proposed flight plan.
+b. performance parameters at the time of waypoint entry.
+c. desired RTA and may not be overwritten.
+d. ECON CRZ speed.
+m: b
+241. Speed restriction (SPD REST) displays the most restrictive of the following speeds:
+a. destination airport speed minus 5 knots.
+b. waypoint speed restriction if greater than 200 knots.
+c. minimum flaps up maneuvering speed.
+d. minimum flap retraction speed.
+m: c
+242. Which of the following parameters related to the present vertical path do the Vertical Path Parameters (FPA, V/B, V/S) display?
+a. FPA-actual flight path angle based on flight plan ground speed and vertical speed.
+b. V/B-vertical bearing direct from the present position on the WPT/ALT line.
+c. V/S-the required vertical speed to fly the displayed FPA.
+d. Blank if there is no entry on the E/D ALT line.
+m: b
+243. When airplane gross weight is not available from the FMC, the Approach Ref page display will be:
+a. flashing.
+b. blank.
+c. box prompts.
+d. INVALID.
+m: c
+@page 45
+244. What information is available with the IRS mode selector in ATT?
+a. Only position and ground speed information.
+b. Only heading information.
+c. Only attitude and heading information.
+d. Only altitude information.
+m: c
+245. Normal IRS alignment is initiated by rotating the MSU switch from OFF to:
+a. ALIGN.
+b. NAV.
+c. ATT.
+d. ON.
+m: b
+246. When the IRSs are operating in the normal navigation mode they provide:
+a. attitude and true and magnetic heading.
+b. acceleration, vertical speed, and ground speed.
+c. track, present position, and wind data.
+d. All of the answers are correct.
+m: d
+247. A fast realignment should be complete in:
+a. 30 seconds.
+b. 1 minute.
+c. 5 minutes.
+d. 10 minutes
+m: a
+248. When does an IRS enter the NAV mode?
+a. The mode selector is moved from OFF to ALIGN and 10 minutes have elapsed.
+b. The mode selector is in NAV, present position entered, and the alignment cycle is complete.
+c. The mode selector is moved from ATT to NAV and alignment is complete.
+d. When all of the information is available for normal operations in the ALIGN mode.
+m: b
+249. Which of the following is not a major component of the inertial system?
+a. Air data inertial reference units (ADIRU).
+b. Inertial system display unit (ISDU).
+c. Instrument Display Unit (IDU) transfer switch.
+d. Mode select unit (MSU).
+m: c
+250. If the FAULT light on the IRS Mode Selector Unit illuminates, it indicates:
+a. the IRS is NOT in ALIGN mode.
+b. an entry of an invalid present position.
+c. a system fault affecting the related IRS ATT and/or NAV mode has been detected.
+d. that DC power for the respective IRS is not normal.
+@page 46
+251. Flashing ALIGN lights on the IRS MSU indicate:
+a. alignment cannot be complete until the present position is entered.
+b. that the airplane has moved.
+c. the IRSs have entered the ATT mode.
+d. the IRSs are in the ALIGN mode.
+252. On which CDU page is the FMC and IRS ground speed displayed?
+a. PROGRESS page 1.
+b. CRZ page.
+c. POS REF page 2/3.
+d. POS INIT page 1.
+253. An entry of .720 for descent into the TGT SPD line on the ACT ECON SPD DES page will:
+a. change the descent mode to a M .720 PATH DES.
+b. change the page title to display ACT M .720 SPD DES.
+c. result in VNAV disengagement.
+d. result in VNAV and LNAV disengagement.
+254. Valid entries in the Via column on the RTE page include:
+a. DIRECT
+b. TO
+c. DEPARTURES
+d. ARRIVALS
+255. TF When the FMC is not receiving the required fuel data from the fuel quantity indication system dashes are displayed and a manual entry is possible.
+256. TF On the RTE page, the origin airport must be entered if the company route is entered.
+257. TF Pushing the ACTIVATE key arms the route for execution as the active route.
+258. TF Selection of an approach or runway from an ARRIVALS page will automatically delete a previously selected approach or runway.
+259. TF Arrivals can be selected on the FMC for either the origin or destination airport.
+260. TF On the FIX INFO page, RAD/ DIS FR, displays the radial and distance from the fix to the airplane. This information is continually updated as the airplane position changes.
+261. TF The RTE LEGS page is used to monitor route progress and modify the route.
+@page 47
+262. TF During a VNAV path descent, the FMC uses idle thrust and pitch to fly a vertical path which complies with altitude and speed restrictions in the flight path.
+263. TF The FMC Advisory Message DRAG REQUIRED indicates the airplane is 10 knots or more above the FMC target speed or within 5 knots of Vmo/ Mmo.
+264. If the FMC receives invalid fuel data:
+a. VNAV disengages and VNAV operation is not possible.
+b. the scratchpad message "VERIFY GW AND FUEL" may be displayed.
+c. periodic entry of fuel weight is required in order to keep gross weight value current.
+d. the scratchpad message "VERIFY GW AND FUEL" may be displayed and periodic entry of fuel weight is required in order to keep gross weight value current.

@@ -1,0 +1,6 @@
+CONFLITO pdf×pdf ng-instruments-fli42 vs ng-instruments-fli47: 'A single DEU has been manually or automatically selected to drive all six display units' x 'A non-dispatchable CDS fault has occurred'
+CONFLITO pdf×pdf ng-antiice-ice23 vs ng-antiice-ice38: 'Sets stick shaker logic for icing conditions for the remainder of the flight.' x 'Sets stick shaker logic for icing conditions only when WING ANTI-ICE switch is ON.'
+CONFLITO oral×pdf fs-79 vs o2-sys-14: 'Only one channel records flight deck area conversations using the area microphone.' x 'The cockpit voice recorder uses four independent channels to'
+CONFLITO oral×pdf ng-warning-war2 vs o2-sys-46: 'All of the above.' x 'Takeoff / Landing configuration warnings.\nLanding gear confi'
+CONFLITO oral×pdf fs-445 vs o2-sys-46: 'All of the answers are correct.' x 'Takeoff / Landing configuration warnings.\nLanding gear confi'
+CONFLITO oral×pdf fs-449 vs o2-sys-47: 'inhibited in flight.' x 'Inhibited while airborne.'

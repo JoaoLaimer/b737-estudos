@@ -1,0 +1,1380 @@
+[
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 1,
+  "q": "The operational airspeed for climb in conditions of severe turbulence, is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "285 KIAS / .72M.",
+   "280 KCAS / .75M.",
+   "280 KIAS / .76M.",
+   "280 KTAS / .75M."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 2,
+  "q": "The Fuel system limitation for temperature in the tank fuel, is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Max temp: 49 degrees Celsius.",
+   "Min temp: 4 degrees below the freezing point of fuel being used.",
+   "Min temp: -49 degrees Celsius.",
+   "Max temp: 40 degrees Celsius."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 3,
+  "q": "When using the Alternate Flaps Master switch during loss of system B hydraulic failure the maximum speed is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "230 Knots.",
+   "235 Knots.",
+   "270 Knots.",
+   "No speed restriction."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 4,
+  "q": "During Rapid depressurization checklist recall, the passenger oxygen switch is activated when:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Cabin altitude exceed 15,000 feet.",
+   "Cabin altitude is 12,500 feet or lower.",
+   "Cabin altitude is 10,000 feet.",
+   "Cabin altitude is or expected to exceed 14,000 feet."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 5,
+  "q": "The Maximum allowable wind speeds when landing weather minima are predicated on Autoland operations:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Headwind 25 kts.",
+   "Tailwind 10 kts.",
+   "Crosswind 20 kts.",
+   "All of answers are correct."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 6,
+  "q": "What is the maximum airspeed limit with a WINDOW OVERHEAT?",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "276 Knots.",
+   "280 Knots.",
+   "250 Knots below 10,000 feet.",
+   "280 Knots below 10,000 feet."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 7,
+  "q": "The Maximum Flap Extended Altitude is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "20,000 feet.",
+   "15,000 feet.",
+   "25,000 feet.",
+   "30,000 feet."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 8,
+  "q": "Do not deploy the Speed Brakes in flight at radio altitudes less than:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "800 feet.",
+   "400 feet.",
+   "1500 feet.",
+   "1000 feet."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 9,
+  "q": "Holding in icing conditions with:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Flaps is permitted.",
+   "Flaps is permitted if the temperature is below 10 degrees Celsius.",
+   "Flaps extended is not permitted.",
+   "All answers are incorrect."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 10,
+  "q": "The Maximum/minimum Runway slope are:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "± 2%.",
+   "± 3%.",
+   "± 1,5%.",
+   "± 4%."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 11,
+  "q": "The Maximum speeds for landing gear and flaps are:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Landing gear 230 Knots and Flaps 255 Knots.",
+   "Landing gear 280 Knots and Flaps 230 Knots.",
+   "Observe Landing gear and flap placards.",
+   "All answers are incorrect."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 12,
+  "q": "The Maximum Takeoff and Landing Altitude is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "8,400 ft, and if High Altitude System Installed 13,500 ft.",
+   "14,000 ft.",
+   "10,000 ft.",
+   "All answers are incorrect."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 13,
+  "q": "The Maximum Operating Altitude is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "43,000 ft.",
+   "41,000 ft.",
+   "45,000 ft.",
+   "All answers are incorrect."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 14,
+  "q": "On revenue flights, the escape slide retention bar must be installed during:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Taxi.",
+   "Takeoff.",
+   "Landing.",
+   "Taxi, takeoff and landing."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 15,
+  "q": "The Standby altimeters do not meet accuracy requirements of RVSM airspace, is it:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "False.",
+   "True."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 16,
+  "q": "The Maximum allowable in-flight difference between Captain and First Officer Altitude display for RVSM is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "150 feet.",
+   "175 feet.",
+   "200 feet.",
+   "200 meters."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 17,
+  "q": "The maximum allowable on-the-ground altitude display differences for RVSM operation between Captain & F/O is between sea level to 5,000 feet is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "50 feet.",
+   "60 feet.",
+   "75 feet.",
+   "30 feet."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 18,
+  "q": "The maximum cabin differential pressure (relief valves is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "8,75 psi.",
+   "9.1 psi.",
+   "8.65 psi.",
+   "9.3 psi."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 19,
+  "q": "The use of aileron trim with autopilot engaged is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Allowed.",
+   "Only allowed in approach mode.",
+   "Prohibited.",
+   "Allowed in single engine operation."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 20,
+  "q": "Do not engage the autopilot for takeoff below:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "800 feet.",
+   "400 feet.",
+   "1,000 feet.",
+   "600 feet."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 21,
+  "q": "If high altitude system installed, do not use the autopilot below:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "50 feet radio altitude airport altitudes above 8,400 feet.",
+   "200 feet AGL airport altitudes above 8,400 feet.",
+   "50 feet AFE airport altitudes above 13,000 feet.",
+   "100 feet radio altitude airport altitudes above 8,400 feet."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 22,
+  "q": "The maximum and minimum glideslope angles for Autoland are respectively:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "3.25 degrees and 2.5 degrees.",
+   "2.5 degrees and 3.25 degrees.",
+   "3.00 degrees and 3.00 degrees.",
+   "3.25 degrees and 2.0 degrees."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 23,
+  "q": "The Autoland capability may only be used to runways:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "At or below 13,600 pressure altitude.",
+   "At or below 10,000 pressure altitude.",
+   "At or below 8,400 pressure altitude.",
+   "All answers are incorrect."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 24,
+  "q": "The use of LVL CHG on final approach is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Permitted below 800 feet AGL.",
+   "Not permitted Below 1,000 feet AFE.",
+   "Not permitted below 800 feet AFE.",
+   "Permitted below 500 feet AGL."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 25,
+  "q": "The engine limit display markings are:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Maximum and minimum limits are red.",
+   "Caution limits are amber.",
+   "AFM limitations.",
+   "All answers are correct."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 26,
+  "q": "The engine ignitions must be on for:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Takeoff, landing, operation in heavy rain and anti-ice operation.",
+   "Takeoff and landing.",
+   "Takeoff, landing, operation in heavy rain.",
+   "All answers are incorrect."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 27,
+  "q": "The in-flight APU operating limit is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "APU bleed + electrical load: max altitude 10,000 ft.",
+   "APU bleed: max alt 17,000 ft.",
+   "APU electrical load: max alt 41,000 ft.",
+   "All answers are correct."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 28,
+  "q": "The APU valve must be closed when:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Ground air connected and isolation valve open.",
+   "Engine nº 1 bleed valve open.",
+   "Isolation and engine nº 2 bleed valves open.",
+   "All answers are correct."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 29,
+  "q": "After three consecutive aborted start attempts, a period of cooling time is required. This cooling tine is:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "Fifteen-minute cooling period.",
+   "Ten-minute cooling period.",
+   "Five-minute cooling period.",
+   "Three-minute cooling period."
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "limitations",
+  "sub": null,
+  "n": 30,
+  "q": "The lateral imbalance between main tanks 1 and 2 must be schedule:",
+  "ref": null,
+  "type": "mc",
+  "opts": [
+   "453 kgs.",
+   "To be zero (0).",
+   "726 kgs.",
+   "907 kgs"
+  ],
+  "answer": null
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 31,
+  "q": "The correct sequence of CABIN ALTITUDE WARNING or Rapid Depressurization Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. Don oxygen masks and set regulators to 100%.\n2. Establish crew communications.\n3. Pressurization mode selector......MAN.\n4. Outflow VALVE switch...............hold in CLOSE until the outflow VALVE\nindication shows fully closed.\n5. If cabin altitude is uncontrollable:\nPassenger signs.......................ON\nPASS OXYGEN switch.................ON\n▪ Go to the Emergency Descent checklist."
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 32,
+  "q": "The correct sequence of Aborted Engine Start Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. Engine start lever (affected engine) ...........CUTOFF"
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 33,
+  "q": "The correct sequence of Airspeed Unreliable Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. Autopilot (if engage) ...............................Disengage\n2. Autothrottle (if engage) ...........................Disengage\n3. F/D switches (both) ................................OFF\n4. Set the following gear up pitch attitude and thrust:\nFlaps extended .....................................10º and 80% N1\nFlaps up ...............................................4º and 75% N1"
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 34,
+  "q": "The correct sequence of APU FIRE Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. APU fire switch ......Confirm ........Pull, rotate to the stop, and hold for 1\nsecond\n2. APU switch ............................................OFF"
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 35,
+  "q": "The correct sequence of Emergency Descent Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. Announce the emergency descent. The pilot flying will advise the cabin\ncrew, on the PA\nSystem, of impending rapid descent. The pilot monitoring will advise ATC\nand obtain the\nArea altimeter setting.\n2. Passenger signs .......................................ON\n3. Without delay, descend to the lowest safe altitude or 10,000 feet,\nwhichever is higher.\n4. ENGINE START switches (both) .....................CONT\n5. Thrust levers (both) ..................................reduce thrust to minimum or\nas needed for anti-ice\n6. Speedbrake ............................................FLIGHT DETENT\nNote: If structural integrity is in doubt, limit speed as much as possible and\navoid high maneuvering loads\n7. SET TARGET SPEED TO Mmo/Vmo."
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 36,
+  "q": "The correct sequence of ENGINE FIRE or Engine Severe Damage or Separation Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. Autothrottle .........(if engage) .............................Disengage\n2. Thrust lever ...... (affected engine) ...(confirm) ...........Close\n3. Engine start lever ...... (affected engine) ...(Confirm) .......CUTOFF\n4. Engine fire switch ......(affected engine) .... (Confirm)...............Pull\nTo manually unlock the engine fire switch, press the override and pull.\n5. If the engine fire switch or ENG OVERHEAT light is illuminated:\nEngine fire switch ......(affected engine) ...................Rotate to the stop\nand hold for 1 second"
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 37,
+  "q": "The correct sequence of Engine Limit or Surge or Stall Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. Autothrottle (if engage) ...........................................Disengage\n2. Thrust lever (affected engine) .............Confirm ...........Retard until\nengine indications stay within limits or thrust lever is closed"
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 38,
+  "q": "The correct sequence of ENGINE OVERHEAT Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. Autothrottle (if engage) ............................................disengage\n2. Thrust lever (affected engine) .......Confirm ..................Close\n3. If the ENG OVERHEAT Light stays illuminated:\n▪ Go to the ENGINE FIRE or Engine Severe Damage or Separation checklist"
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 39,
+  "q": "The correct sequence of LANDING CONFIGURATION Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. Assure correct airplane landing configuration."
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 40,
+  "q": "The correct sequence of TAKEOFF CONFIGURATION Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. Assure correct airplane takeoff configuration."
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 41,
+  "q": "The correct sequence of Loss of Thrust On Both Engines Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. ENGINE START switches (both) ...................................FLT\n2. Engine start levers (both) .........................................CUTOFF\n3. When EGT decreases:\nEngine start levers (both) .........................................IDLE detent\n4. If EGT reaches a redline or there is no increase in EGT within 30 seconds:\nEngine start lever (affected engine) .........Confirm .........CUTOFF, then\nIDLE detent\nIf EGT again reaches a redline or there is no increase in EGT within 30s\nseconds, repeat as needed."
+ },
+ {
+  "src": "oral2",
+  "section": "recall",
+  "sub": null,
+  "n": 42,
+  "q": "The correct sequence of Runaway Stabilizer Non-normal checklist is:",
+  "ref": null,
+  "type": "open",
+  "answer_text": "1. Control column .........................................................Hold firmly\n2. Autopilot (if engage) ..................................................Disengage\n3. Autothrottle (if engage) ..............................................Disengage\n4. Control column and thrust levers ...................................Control\nairplane pitch attitude and airspeed\n5. Main Electric Stabilizer trim ..........................................Reduce\ncontrol column forces\n6. If the runaway stop after the autopilot is disengaged:\nDo not re-engage the autopilot or autothrottle\n7. If the runaway continues after the autopilot is disengaged:\nSTAB TRIM cutout switches (both) ...................................CUTOUT\nIf the runaway continues:\nStabilizer trim wheel ....................................................Grasp and hold"
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "AIRPLANE GENERAL, EMERGENCY EQUIPMENT, DOORS, WINDOWS",
+  "n": 1,
+  "q": "At what cabin altitude is the passenger oxygen system automatically activated?",
+  "ref": "FCOM 1.30.15",
+  "type": "open",
+  "answer_text": "14,000 feet"
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "AIRPLANE GENERAL, EMERGENCY EQUIPMENT, DOORS, WINDOWS",
+  "n": 2,
+  "q": "The PASS OXY ON light illuminates. What does this indicate?",
+  "ref": "FCOM 1.30.16",
+  "type": "open",
+  "answer_text": "The passenger oxygen system is activated and masks have dropped."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "AIRPLANE GENERAL, EMERGENCY EQUIPMENT, DOORS, WINDOWS",
+  "n": 3,
+  "q": "The cargo compartments on the 737NG are fire containment compartments designated as:",
+  "ref": "FCOM 1.40.79",
+  "type": "open",
+  "answer_text": "Class C"
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "AIR SYSTEMS",
+  "n": 4,
+  "q": "What is the position of the isolation valve when the ISOLATION VALVE switch is in AUTO?",
+  "ref": "FCOM 2.10.2",
+  "type": "open",
+  "answer_text": "Open, if either engine BLEED air or air conditioning PACK switch positioned OFF."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "AIR SYSTEMS",
+  "n": 5,
+  "q": "The bleed air duct pressure indicator:",
+  "ref": "FCOM 2.20.2",
+  "type": "open",
+  "answer_text": "Is AC operated."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "AIR SYSTEMS",
+  "n": 6,
+  "q": "What causes the PACK light to illuminate?",
+  "ref": "FCOM 2.10.12",
+  "type": "open",
+  "answer_text": "Indicates pack trip off or failure of both primary and standby pack controls."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "ANTI-ICE, RAIN",
+  "n": 7,
+  "q": "The window heat PWR TEST:",
+  "ref": "FCOM S.P 3.4",
+  "type": "open",
+  "answer_text": "Verifies operation of the window heat system."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "ANTI-ICE, RAIN",
+  "n": 8,
+  "q": "When are the ENGINE ANTI-ICE switches turned ON if icing conditions exist on the ground?",
+  "ref": "FCOM S.P 16.4",
+  "type": "open",
+  "answer_text": "During the after engine start procedure."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "ANTI-ICE, RAIN",
+  "n": 9,
+  "q": "What is the maximum airspeed limit with a WINDOW OVERHEAT situation?",
+  "ref": "QRH 3.6",
+  "type": "open",
+  "answer_text": "250 KIAS below 10,000 feet."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "ANTI-ICE, RAIN",
+  "n": 10,
+  "q": "Which pitot probes and sensors are not heated?",
+  "ref": "FCOM 3.20.5",
+  "type": "open",
+  "answer_text": "The static ports."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "AUTOMATIC FLIGHT",
+  "n": 11,
+  "q": "After lift-off, the A/T remains in THR HLD until:",
+  "ref": "FCOM 4.20.13",
+  "type": "open",
+  "answer_text": "800 feet above field elevation AFE."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "AUTOMATIC FLIGHT",
+  "n": 12,
+  "q": "When control wheel pressure is released during CWS roll operation, the airplane will roll wings level when the bank angle is:",
+  "ref": "FCOM 4.20.9",
+  "type": "open",
+  "answer_text": "6 degrees or less."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "AUTOMATIC FLIGHT",
+  "n": 13,
+  "q": "The automatic flight system (AFS) consists of:",
+  "ref": "FCOM 4.20.1",
+  "type": "open",
+  "answer_text": "The autopilot flight director system (AFDS) and the autothrottle (A/T)."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "COMMUNICATIONS",
+  "n": 14,
+  "q": "Which statement is true concerning the Cockpit Voice Recorder?",
+  "ref": "FCOM 5.20.9",
+  "type": "open",
+  "answer_text": "The cockpit voice recorder uses four independent channels to record flight deck audio for 120 minutes."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "COMMUNICATIONS",
+  "n": 15,
+  "q": "The flight Deck CALL light illuminated blue:",
+  "ref": "FCOM 5.20.5 / 5.10.24",
+  "type": "open",
+  "answer_text": "Indicates that the flight deck is being called by flight attendants or ground crew."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "COMMUNICATIONS",
+  "n": 16,
+  "q": "Altitude alert, Ground proximity Warning System (GPWS), and windshear are:",
+  "ref": "FCOM 5.20.3",
+  "type": "open",
+  "answer_text": "Not Heard (audio warnings) on an audio system operating in the degraded mode."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "ELECTRICAL",
+  "n": 17,
+  "q": "Illumination of the amber BAT DISCHARGE light indicates:",
+  "ref": "FCOM 6.10.6",
+  "type": "open",
+  "answer_text": "Excessive battery discharge is detected with the battery switch on."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "ELECTRICAL",
+  "n": 18,
+  "q": "In flight, an amber TR UNIT light illuminates if:",
+  "ref": "FCOM 6.10.6",
+  "type": "open",
+  "answer_text": "TR1 or TR2 and TR3 fails."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "ELECTRICAL",
+  "n": 19,
+  "q": "One basic principle of operation for the 737 electrical system is:",
+  "ref": "FCOM 6.20.1",
+  "type": "open",
+  "answer_text": "There is no paralleling of the AC sources of power."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "ENGINES, APU",
+  "n": 20,
+  "q": "If engine oil pressure is in the amber band with takeoff thrust set:",
+  "ref": "QRH 7.21",
+  "type": "open",
+  "answer_text": "DO NOT TAKEOFF."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "ENGINES, APU",
+  "n": 21,
+  "q": "What is the position of the packs switches during the secure air conditioning checklist? (REF CHECKLIST) (N.P 21.146)",
+  "ref": null,
+  "type": "open",
+  "answer_text": "OFF."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "ENGINES, APU",
+  "n": 22,
+  "q": "The APU may be used as an electrical and bleed air source simultaneously up to: (REF LIMIT 10.7)",
+  "ref": null,
+  "type": "open",
+  "answer_text": "10,000 feet."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FIRE PROTECTION",
+  "n": 23,
+  "q": "Illumination of the APU DET INOP light indicates:",
+  "ref": "FCOM 8.10.4",
+  "type": "open",
+  "answer_text": "No fire protection, do not start the APU."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FIRE PROTECTION",
+  "n": 24,
+  "q": "Engine fire detection requires:",
+  "ref": "FCOM 8.20.1",
+  "type": "open",
+  "answer_text": "Both detection loops must sense a fire or overheat condition."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FIRE PROTECTION",
+  "n": 25,
+  "q": "The power source for engine fire extinguishing is:",
+  "ref": "FCOM 8.20.1",
+  "type": "open",
+  "answer_text": "The hot battery bus."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FIRE PROTECTION",
+  "n": 26,
+  "q": "Prior to performing the FIRE/OVHT WARNING test with the APU operating:",
+  "ref": "FCOM N.P 21.28",
+  "type": "open",
+  "answer_text": "Ground personnel should be notified."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FLIGHT CONTROLS",
+  "n": 27,
+  "q": "How many flight spoilers are located on the upper surface of each wing?",
+  "ref": "FCOM 9.20.5",
+  "type": "open",
+  "answer_text": "Four."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FLIGHT CONTROLS",
+  "n": 28,
+  "q": "During descent from altitude, you need to decrease your airspeed by using your speed brakes. What is the correct position for the SPEED BRAKE LEVER?",
+  "ref": "FCOM 9.10.11",
+  "type": "open",
+  "answer_text": "FLIGHT DETENT."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FLIGHT CONTROLS",
+  "n": 29,
+  "q": "The ALTERNATE FLAPS master switch:",
+  "ref": "FCOM 9.10.3 / 9.20.21",
+  "type": "open",
+  "answer_text": "Arms the ALTERNATE FLAPS position switch, activates the standby hydraulic pump, and closes the trailing edge flaps bypass valve."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FLIGHT INSTRUMENTS, DISPLAYS",
+  "n": 30,
+  "q": "The decision height or minimum altitude reference display on the CDS is set:",
+  "ref": "FCOM 10.11.32",
+  "type": "open",
+  "answer_text": "Independently by each pilot using left or right EFIS control panel."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FLIGHT INSTRUMENTS, DISPLAYS",
+  "n": 31,
+  "q": "The airplane is on the ground and the flight recorder switch is in NORMAL. The flight recorder.",
+  "ref": "FCOM 10.16.26",
+  "type": "open",
+  "answer_text": "Operates when either engine is operating.* Operates whenever the battery switch is ON."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FLIGHT INSTRUMENTS, DISPLAYS",
+  "n": 32,
+  "q": "The position trend vector segments extending from the airplane symbol on the navigation displays represent:",
+  "ref": "FCOM 10.41.12",
+  "type": "open",
+  "answer_text": "A prediction of the airplane’s position at the end of 30, 60 and 90 seconds intervals."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FLIGHT INSTRUMENTS, DISPLAYS",
+  "n": 33,
+  "q": "The CDS FAULT annunciation:",
+  "ref": "QRH 10.9 / FCOM 10.11.45",
+  "type": "open",
+  "answer_text": "Is displayed only on the ground."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FLIGHT MANAGEMENT, NAVIGATION",
+  "n": 34,
+  "q": "When an active database expires in flight:",
+  "ref": "FCOM 11.40.9",
+  "type": "open",
+  "answer_text": "The expired database continues to be used until the active date is changed after landing."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FLIGHT MANAGEMENT, NAVIGATION",
+  "n": 35,
+  "q": "Which factor is not considered in the TRIP/CRZ computation?",
+  "ref": "FCOM 11.40.49",
+  "type": "open",
+  "answer_text": "RESERVES."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FLIGHT MANAGEMENT, NAVIGATION",
+  "n": 36,
+  "q": "To climb in the shortest horizontal distance, MAX ANGLE should be selected on this FMC page.",
+  "ref": "FCOM 11.41.7",
+  "type": "open",
+  "answer_text": "CLB."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FUEL",
+  "n": 37,
+  "q": "In which fuel tanks are bypass valve located?",
+  "ref": "FCOM 12.20.2 / 12.20.5",
+  "type": "open",
+  "answer_text": "Both main tanks."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FUEL",
+  "n": 38,
+  "q": "Where is the fuel temperature sensor located?",
+  "ref": "FCOM 12.20.3",
+  "type": "open",
+  "answer_text": "In Main Tank number 1."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "FUEL",
+  "n": 39,
+  "q": "Can tank-to-tank transfer of fuel be accomplished in flight?",
+  "ref": "FCOM 12.20.1 / S.P 12.5 / S.P 12.6",
+  "type": "open",
+  "answer_text": "No."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "HYDRAULICS",
+  "n": 40,
+  "q": "If a leak occurs in the B system, the Standby hydraulic system will:",
+  "ref": "FCOM 13.20.5",
+  "type": "open",
+  "answer_text": "A leak in the B system has no effect on the standby hydraulic system."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "HYDRAULICS",
+  "n": 41,
+  "q": "Autoslats are normally powered by:",
+  "ref": "FCOM 13.20.3",
+  "type": "open",
+  "answer_text": "System B."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "HYDRAULICS",
+  "n": 42,
+  "q": "System A and B hydraulic fluid is cooled by:",
+  "ref": "FCOM 13.20.4",
+  "type": "open",
+  "answer_text": "Heat exchangers located in the main fuel tanks."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "LANDING GEAR",
+  "n": 43,
+  "q": "If a landing is made with RTO selected (AUTOBRAKE select switch is not cycled through OFF):",
+  "ref": "FCOM 14.20.5",
+  "type": "open",
+  "answer_text": "NO automatic braking action occurs and the AUTO BRAKE DISARM light illuminates two seconds after touchdown."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "LANDING GEAR",
+  "n": 44,
+  "q": "What system normally provides hydraulic pressure for nose wheel steering?",
+  "ref": "FCOM 14.20.3",
+  "type": "open",
+  "answer_text": "System A."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "LANDING GEAR",
+  "n": 45,
+  "q": "What happens if you reject a takeoff after reaching 90 knots with the autobrakes in RTO?",
+  "ref": "FCOM 14.20.4",
+  "type": "open",
+  "answer_text": "Maximum braking pressure is applied when thrust levers are retarded to idle."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "WARNING SYSTEMS",
+  "n": 46,
+  "q": "The PSEU system on the ground monitors which of the following?",
+  "ref": "FCOM 15.20.8",
+  "type": "open",
+  "answer_text": "Takeoff / Landing configuration warnings.\nLanding gear configuration warning.\nAir / Ground sensing."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "WARNING SYSTEMS",
+  "n": 47,
+  "q": "The Mach / Airspeed Warning System test is Inhibited:",
+  "ref": "FCOM 15.10.5",
+  "type": "open",
+  "answer_text": "Inhibited while airborne."
+ },
+ {
+  "src": "oral2",
+  "section": "systems",
+  "sub": "WARNING SYSTEMS",
+  "n": 48,
+  "q": "The Ground Proximity Warning System Test Switch is Inhibited:",
+  "ref": "FCOM 15.10.10",
+  "type": "open",
+  "answer_text": "Inhibit in flight."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Simulador",
+  "n": 1,
+  "q": "Com Flap 1, para todos os pesos, qual é a velocidade de manobra recomendada durante a aproximação, usando como referência a Vref.",
+  "ref": "FCTM",
+  "type": "open",
+  "answer_text": "Flaps 1 - VREF 40+50"
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Simulador",
+  "n": 2,
+  "q": "Descreva a manobra de “Rejected Landing”.",
+  "ref": "FCTM",
+  "type": "open",
+  "answer_text": "A rejected landing is a discontinued landing attempt and go-around initiated at\nlow altitude (below DA(H) or MDA(H)) but prior to touchdown. If a rejected landing becomes\nnecessary, follow the Go-Around and Missed Approach procedure as prescribed in the\nFCOM/QRH.\nNote: When landing, the TO/GA switches are inhibited near touchdown and on the ground.\nRefer to the FCOM, Automatic Flight chapter for details."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Simulador",
+  "n": 3,
+  "q": "Qual é o limite de componente de “crosswind”, de “Takeoff” e “Landing” para uma pista “Dry” e “Wet”, sem informe ou com ação de quebra não mensurável?",
+  "ref": "FCOM",
+  "type": "open",
+  "answer_text": "Takeoff   Dry = 33 kt.\nWet = 25 kt.\nLanding  Dry  = 33 kt.\nWet  = 25 kt."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Simulador",
+  "n": 4,
+  "q": "Qual a componente máxima de vento de través durante o “Landing” em “AUTOLAND”, para uma pista “Dry” e “Wet”?",
+  "ref": "FCOM",
+  "type": "open",
+  "answer_text": "Landing  Dry = 20 kt.\nWet = 15 kt."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Simulador",
+  "n": 5,
+  "q": "Qual o gradiente mínimo para a decolagem de uma aeronave B739, na condição monomotor durante o segundo segmento?",
+  "ref": "Performance",
+  "type": "open",
+  "answer_text": "2.4%."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Simulador",
+  "n": 6,
+  "q": "Numa aproximação RNP 0.3 genérico, LNAV/VNAV, qual é o mínimo a ser considerado na carta de aproximação?",
+  "ref": "FCOM",
+  "type": "open",
+  "answer_text": "DA."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Simulador",
+  "n": 7,
+  "q": "Qual é a frase padrão utilizada para responder à manutenção após o mesmo informar “SLATS MOVING”, e o F/O confirmar no indicador a correta posição dos flaps, após o “Pushback”?",
+  "ref": "FCOM",
+  "type": "open",
+  "answer_text": "“FLAPS E SLATS OK, REMOVA O PINO COM SINAL VISUAL ESQUERDA/DIREITA”."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Simulador",
+  "n": 8,
+  "q": "Qual é o “Standard Callout” para comandar o recolhimento do trem de pouso durante a decolagem?",
+  "ref": "FCOM",
+  "type": "open",
+  "answer_text": "“POSITIVE RATE”."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Simulador",
+  "n": 9,
+  "q": "Em uma aproximação ILS CAT I, quais são os Callouts do PM a 1.000 ft AFE, Estabilizado e não Estabilizado)?",
+  "ref": "FCOM",
+  "type": "open",
+  "answer_text": "“ONE THOUSAND STABILIZED” e “ONE THOUSAND, NOT STABILIZED, GO-\nAROUND”."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Simulador",
+  "n": 10,
+  "q": "Quais são as condições meteorológicas para utilizar o Engine Anti-Ice e o Wing Anti-Ice na decolagem?",
+  "ref": "FCOM",
+  "type": "open",
+  "answer_text": "As considerações associadas à operação em clima frio, são principalmente\npreocupantes com baixas temperaturas e com a presença de: “ice, snow, slush and standing\nwater on the airplane, ramps, taxiways, and runways”.\nExistem condições de formação de gelo quando a OAT (no solo) ou a TAT (em voo) é de 10°C,\nou abaixo, e qualquer uma das seguintes condições existirem:\n• Umidade visível (nuvens, neblina com visibilidade de uma (1) milha terrestre (1600\nmetros) ou menos, chuva, neve, granizo, cristais de gelo e assim por diante) está\npresente, ou;\n• Gelo, neve, lama ou água parada estão presentes nas rampas, pistas de taxi, ou\npistas."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 1,
+  "q": "Hoje, qual é o peso limite de Decolagem no nosso voo?",
+  "ref": "Dispatch Release",
+  "type": "open",
+  "answer_text": "LOWEST OF RWY, CLB, PAVEMENT (PCN), STRUCTURAL.\nMAXIMUM RAMPA WEIGH.\nMZFW.\nMLDW\nCFP LIMITED (CFP) (TANKAGE) – (Item E, do Dispatch Release).\nTIRE SPEED.\nBRAKE ENERGY."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 2,
+  "q": "Qual a validade do OFP do nosso voo?",
+  "ref": "OFP",
+  "type": "open",
+  "answer_text": "FC VALID DAY/TIME to DAY/TIME."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 3,
+  "q": "Qual o MFOD do nosso voo?",
+  "ref": "OFP",
+  "type": "open",
+  "answer_text": "MFOD: ____________ OFP."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 4,
+  "q": "Qual é a shear máxima do nosso voo?",
+  "ref": "OFP",
+  "type": "open",
+  "answer_text": "Navigation log __________OFP."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 5,
+  "q": "Defina o que é a Safety Window E Aproximação Estabilizada na GOL:",
+  "ref": "OM",
+  "type": "open",
+  "answer_text": "A 1000ft AFE, além da aeronave já estar na configuração de pouso, estar com\nvelocidade compatível (não inferior a Vref acrescida das correções de vento descritas no\nFCTM, nem superior a Vref + 15);\nAjustes de potência apropriados para a configuração da aeronave independente do uso do\nAutothrottle;\nManter a aeronave no perfil de aproximação vertical adequado (glide path);\nPequenas correções de proa e atitude da aeronave necessárias para manter a trajetória\ncorreta do voo;\nTodos os “briefings” e “checklists” executados;\nEstar com asas niveladas acima de 300ft AGL em aproximações RNP-AR e Circling\napproaches;"
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 6,
+  "q": "O que significa o acrônimo TELC?",
+  "ref": "OM",
+  "type": "open",
+  "answer_text": "T – Tempo (Disponível para o pouso);\nE – Emergência (Tipo de pane);\nL – Local (do Pouso);\nC – Comunicador (Quem comunica a emergência aos passageiros)"
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 7,
+  "q": "Qual é o código transponder a ser selecionado no transponder no caso de falha de comunicação?",
+  "ref": "OM 9.1.15",
+  "type": "open",
+  "answer_text": "7600."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 8,
+  "q": "Cite dois reportes obrigatórios de segurança operacional?",
+  "ref": "OM 9.1.16",
+  "type": "open",
+  "answer_text": "• Colisão com fauna;\n• Alertas do EGPWS;\n• Alarmes ou situações relacionadas a fogo ou fumaça;\n• Colisão da aeronave com equipamentos ou veículos;\n• Hard landing;\n• Condições meteorológicas adversas/extremas;\n• Overspeed;\n• Flap/landing gear placard exceedance.;\n• Stick shaker;\n• Upset;\n• Windshear;\n• Cinzas vulcânicas;\n• TCAS RA;\n• Vazamento de combustível em voo;\n• Pouso com combustível inferior à reserva mínima (30 min);\n• Runway incursion/excursion;\n• RTO; • Falha de motor em voo;\n• Airspeed Unreliable;\n• Interferência ilícita;\n• Tail strike;\n• Despressurização;\n• Lesões a pessoas;\n• F.O.D;\n• Percepção de pista escorregadia, independente da condição (dry/wet);\n• Desvio vertical inadvertido de 300 pés ou mais da altitude autorizada em voo de cruzeiro."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 9,
+  "q": "Qual a correção a ser inserida na VREF com a componente de vento de través?",
+  "ref": "FCTM",
+  "type": "open",
+  "answer_text": "Zero."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 10,
+  "q": "Qual o valor do Reserve Fuel, em percentual, (%) utilizado pela Gol na navegação /OFP?",
+  "ref": "OM 4.1.1",
+  "type": "open",
+  "answer_text": "Reserve 5%."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 11,
+  "q": "Qual o CALLOUT para recolhimento do Trem de Pouso?",
+  "ref": "FCOM",
+  "type": "open",
+  "answer_text": "Positive rate."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 12,
+  "q": "Qual o CALLOUT que deve ser efetuado pelo PM quando a 1000ft AFE na aproximação?",
+  "ref": "FCOM",
+  "type": "open",
+  "answer_text": "One Thousand, Stabilized.\nOne Thousand, Not Stabilized, Go Around."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 13,
+  "q": "Qual o CALLOUT que deve ser efetuado pelo PM quando a 500ft AFE na aproximação?",
+  "ref": "FCOM",
+  "type": "open",
+  "answer_text": "Five hundred, wind______."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 14,
+  "q": "Onde está a informação sobre o procedimento de decolagem normal que diz sobre os requerimentos para decolagem Noise Abatement?",
+  "ref": "FCTM Cap 3",
+  "type": "open",
+  "answer_text": "FCTM (A decolagem Noise Abatement é atendida pelos procedimentos de\ndecolagem normal do B739).\nOu E.O"
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 15,
+  "q": "Qual o valor pode variar, em graus, durante a rotation and Liftoff, todos os motores na decolagem, para o Boeing B739?",
+  "ref": "FCTM",
+  "type": "open",
+  "answer_text": "de 2 a 3 graus."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 16,
+  "q": "Qual o minimum tail clearance, em centímetros, para o B737-800/MAX8 com Flaps 1 durante a decolagem?",
+  "ref": "FCTM",
+  "type": "open",
+  "answer_text": "33 centímetros."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 17,
+  "q": "Qual o Tail strike pitch atitude (em graus), para todos os Flaps durante a decolagem no B737-700, B737-800 e MAX8?",
+  "ref": "FCTM",
+  "type": "open",
+  "answer_text": "B737-700 – Pitch 14.7\nB737-800 e MAX8 – Pitch 11.0"
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 18,
+  "q": "Qual o vento de través máximo para a operação do copiloto?",
+  "ref": "FCTM e OM",
+  "type": "open",
+  "answer_text": "15 Kts"
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 19,
+  "q": "Quando devo utilizar o VDP em uma aproximação RNP?",
+  "ref": "FCTM",
+  "type": "open",
+  "answer_text": "Quando a aproximação RNP for somente com LNAV (MDA)."
+ },
+ {
+  "src": "oral2",
+  "section": "oper",
+  "sub": "Rota",
+  "n": 20,
+  "q": "Qual a altitude sobre a pista deve ser iniciada o Flare?",
+  "ref": "FCTM",
+  "type": "open",
+  "answer_text": "Aproximadamente 20ft."
+ }
+]

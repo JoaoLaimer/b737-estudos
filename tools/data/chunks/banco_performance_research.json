@@ -1,0 +1,219 @@
+[
+ {
+  "n": 391,
+  "answer": "d",
+  "confidence": "alta",
+  "note": "FCTM NG: Cat II pode usar um ou dois autopilotos ou diretor de voo.",
+  "source": "https://www.pprune.org/tech-log/431516-737ng-cat-ii.html"
+ },
+ {
+  "n": 409,
+  "answer": "d",
+  "confidence": "media",
+  "note": "FCOM Boeing: reduz-se peso limitado por pista/obstaculo e V1; VR/V2 nao mudam.",
+  "source": "https://manualshive.com/en/manual/gol/737-8/2239148?page=553"
+ },
+ {
+  "n": 410,
+  "answer": "c",
+  "confidence": "media",
+  "note": "Stopway aumenta V1; VR e V2 podem permanecer normais.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 411,
+  "answer": "a",
+  "confidence": "alta",
+  "note": "AFM: antiskid inop, pista contaminada e reducao maxima de 25%.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 412,
+  "answer": "a",
+  "confidence": "baixa",
+  "note": "Regra dos 60% (121.195); b tambem e plausivel, e 3,2% e gradiente com todos motores.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 413,
+  "answer": "b",
+  "confidence": "alta",
+  "note": "V1(MCG) e o V1 associado a VMCG, velocidade minima de controle no solo.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 414,
+  "answer": "b",
+  "confidence": "media",
+  "note": "V1: velocidade maxima na qual a primeira acao de parada deve ocorrer (definicao FAA).",
+  "source": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC%20120-62.pdf"
+ },
+ {
+  "n": 415,
+  "answer": "d",
+  "confidence": "alta",
+  "note": "V2: subida com motor inoperante, minimo 1,13 VSR e 1,1 VMCA.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 416,
+  "answer": "c",
+  "confidence": "alta",
+  "note": "VMBE e a velocidade maxima de energia de freio demonstrada.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 417,
+  "answer": "c",
+  "confidence": "alta",
+  "note": "Parada iniciada apos V1 pode nao caber na pista.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 418,
+  "answer": "b",
+  "confidence": "media",
+  "note": "V1/VR/V2 na temperatura assumida; V1(MCG) na OAT real.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 419,
+  "answer": "b",
+  "confidence": "alta",
+  "note": "Derate e permitido em pista contaminada; temperatura assumida nao.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 420,
+  "answer": "b",
+  "confidence": "alta",
+  "note": "VR >= 1,05 VMCA.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 421,
+  "answer": "b",
+  "confidence": "baixa",
+  "note": "Segmento final acima de 400 ft exige 1,2% para bimotor; segmento 3 e aceleracao nivelada.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 422,
+  "answer": "c",
+  "confidence": "alta",
+  "note": "ECON gera custo minimo de viagem.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 423,
+  "answer": "b",
+  "confidence": "alta",
+  "note": "Improved climb usa V2 maior para aumentar peso limitado por subida.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 424,
+  "answer": "d",
+  "confidence": "alta",
+  "note": "Limite operacional de inclinacao da pista +/-2%.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 425,
+  "answer": "d",
+  "confidence": "baixa",
+  "note": "Forum 737 afirma que clearway nao pode ser usado em pista molhada; logo d e a falsa.",
+  "source": "https://www.pprune.org/tech-log/57931-boeing-737ng-wet-runway-speeds.html"
+ },
+ {
+  "n": 426,
+  "answer": "b",
+  "confidence": "media",
+  "note": "Iniciar proximo flap dentro de 10 kt da velocidade recomendada.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 427,
+  "answer": "d",
+  "confidence": "media",
+  "note": "As tres afirmacoes sao verdadeiras, logo d (todas corretas) e a que 'nao e verdadeira' pela logica da questao.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 428,
+  "answer": "b",
+  "confidence": "alta",
+  "note": "Reducao maxima de empuxo por temperatura assumida e 25%.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 429,
+  "answer": "d",
+  "confidence": "media",
+  "note": "FCOM Boeing: reduz-se peso limitado por pista/obstaculo e V1; VR/V2 nao mudam.",
+  "source": "https://manualshive.com/en/manual/gol/737-8/2239148?page=553"
+ },
+ {
+  "n": 430,
+  "answer": "c",
+  "confidence": "alta",
+  "note": "ECON gera custo minimo de viagem.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 431,
+  "answer": "b",
+  "confidence": "alta",
+  "note": "Improved climb usa V2 maior que o normal.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 432,
+  "answer": "c",
+  "confidence": "media",
+  "note": "Stopway aumenta V1; VR e V2 podem permanecer normais.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 433,
+  "answer": "a",
+  "confidence": "alta",
+  "note": "AFM: antiskid inop, pista contaminada e reducao maxima de 25%.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 434,
+  "answer": "d",
+  "confidence": "alta",
+  "note": "Limite operacional de inclinacao da pista +/-2%.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 435,
+  "answer": "a",
+  "confidence": "baixa",
+  "note": "Regra dos 60% (121.195); b tambem e plausivel, e 3,2% e gradiente com todos motores.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 436,
+  "answer": "b",
+  "confidence": "alta",
+  "note": "Derate e permitido em pista contaminada; temperatura assumida nao.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 437,
+  "answer": "c",
+  "confidence": "alta",
+  "note": "VMBE e a velocidade maxima de energia de freio demonstrada.",
+  "source": "conhecimento proprio (Boeing 737NG FCOM/QRH, 14 CFR 25/121.195); nao confirmado na web"
+ },
+ {
+  "n": 438,
+  "answer": "c",
+  "confidence": "media",
+  "note": "Reduzir 3.900 kg dos limites de pista (80.000->76.100) e obstaculo (78.000->74.100); subida 75.000 nao reduz; menor = 74.100 kg.",
+  "source": "https://manualshive.com/en/manual/gol/737-8/2239148?page=553"
+ }
+]

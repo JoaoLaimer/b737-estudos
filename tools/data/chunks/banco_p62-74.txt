@@ -1,0 +1,302 @@
+@page 62
+## Limitations
+349. Operational airspeed for climb in conditions of severe turbulence is:
+a. 285 KIAS /.72M
+b. 280 KCAS /.75M
+c. 280 KIAS /.76M
+d. 280 KTAS /.75M
+350. The maximum demonstrated takeoff and landing crosswind is ___ knots.
+a. 25 kts
+b. 38 kts
+c. 36 kts
+d. 33 kts
+351. The maximum cabin differential pressure (relief valves) is:
+a. 11.1 psi
+b. 9.1 psi
+c. 7.3 psi
+d. 8.5 psi
+352. Fuel System limitation for temperature using Jet A, Jet a-1, or JP-5 is:
+a. max temp: 49 degrees Celsius
+b. min temp: 3 degree below the freezing point of the fuel being used.
+c. min temp: -43 degrees Celsius
+d. max temp: 40 degrees Celsius
+353. Operation with assumed temperature reduced takeoff thrust is not permitted with:
+a. inoperative alternate nose wheel steering
+b. inoperative RTO mode
+c. inoperative anti-skid
+d. inoperative alternate brakes
+354. Do not deploy the Speedbrakes in flight at radio altitudes less than:
+a. 700 feet
+b. 400 feet
+c. 1500 feet
+d. 1000 feet
+@page 63
+355. When using the Alternate Flaps Master switch during loss of system B hydraulic failure the maximum speed is:
+a. 230 knots
+b. 235 knots
+c. 270 knots
+d. no speed restriction
+356. During loss of both engine driven generations, and main tank fuel pumps inoperative, thrust deterioration or engine flameout may occur at what altitude.
+a. 30,000 ft or above
+b. 25,000 ft or above
+c. 33,000 ft or above
+d. any altitude below 30,000 ft
+357. During Rapid depressurization checklist recall, the passenger oxygen switch is activated when:
+a. cabin altitude exceeds 15,000 feet
+b. cabin altitude is 12,500 feet or lower
+c. cabin altitude is 10,000 feet
+d. cabin altitude is 14,000 feet or is expected to exceed 14,000 feet.
+358. Maximum allowable wind speeds when landing weather minima are predicated on autoland operations:
+a. Headwind 25 kts
+b. Tailwind 10 kts
+c. Crosswind 20 kts
+d. All of the answers are correct.
+359. What is the maximum airspeed limit with a WINDOW OVERHEAT?
+a. 250 knots.
+b. 280 knots.
+c. 250 knots below 10,000 feet.
+d. 280 knots below 10,000 feet
+360. Maximum Flap Extension Altitude is:
+a. 20,000 ft.
+b. 15,000 ft.
+c. 25,000 ft
+d. 30,000 ft
+@page 64
+361. Minimum width of pavement for 180 degree turn is:(-600)
+a. 58.4 ft (17.8 m)
+b. 62.3 ft (19.0 m)
+c. 65.0 ft (19.8 m)
+d. 53.2 ft (16.2 m)
+362. Minimum wing tip radius for 180 degree turn is:(-700)
+a. 69.1 ft (21.1 m)
+b. 68.7 ft (20.9 m)
+c. 73.0 ft (22.3 m)
+d. 61.4 ft (18.7 m)
+363. Wheel base distance between main landing gear is:(-600/-700/-800-900)
+a. 18.8 ft (5.7 m)
+b. 20.0 ft (6.1 m)
+c. 22.7 ft (6.9 m)
+d. 25.3 ft (7.7 m)
+364. Minimum width of pavement for 180 degree turn is: (-700)
+a. 64.3 ft (19.6 m)
+b. 68.7 ft (20.9 m)
+c. 73.0 ft (22.3 m)
+d. 61.4 ft (18.7 m)
+365. Minimum width of pavement for 180 degree turn is:(-800)
+a. 77.1 ft (23.5 m)
+b. 81.3 ft (24.8 m)
+c. 86.0 ft (26.2 m)
+d. 74.5 ft (22.7 m)
+366. Minimum wing tip radius for 180 degree turn is:(-600)
+a. 68.0 ft (20.7 m)
+b. 62.3 ft (19.0 m)
+c. 65.0 ft (19.8 m)
+d. 53.2 ft (16.2 m)
+367. Minimum wing tip radius for 180 degree turn is:(-800)
+a. 71.6 ft (21.8 m)
+b. 81.3 ft (24.8 m)
+c. 86.0 ft (26.2 m)
+d. 74.5 ft (22.7 m)
+@page 65
+368. The purpose of the minimum equipment list is to allow the operator to:
+a. operate the aircraft in various nonstandard configurations approved by the FAA or appropriate regulatory agency.
+b. ferry the aircraft to next destination with revenue passengers aboard.
+c. conduct flight operations for 10 consecutive days before repair of item is made.
+d. conduct flight solely at captains discretion in non emergent conditions.
+369. Items for which the FAA feels special procedures are necessary are identified by an (M) and/or and (O). Items in the minimum equipment list preceded by an (O) indicates?
+a. normal flight crew procedures modified or supplemented to account for the inoperative item.
+b. specific procedures that must be accomplished to configure the aircraft for flight with the inoperative item.
+c. operations are approved for 3 consecutive days before repairs are made.
+d. specific procedures accomplished only by maintenance personnel.
+@page 66
+## Load, Balance and Servicing
+370. The maximum allowable lateral imbalance between tanks 1 and 2 must be scheduled to be:
+a. Zero
+b. Within 1000 lbs, all flight conditions.
+c. Within 453 Kilograms for taxi and takeoff.
+d. Within 453 Kilograms during flight and landing.
+371. To gain access to the aircraft Batteries:
+a. remove the access panel above the EE compartment.
+b. remove the aft access panel in the nose wheel well.
+c. remove the forward access panel in the nose wheel well.
+d. remove the forward access panel in the forward cargo compartment.
+372. During refuel operations, the fueling panel quantity indicators begin to flash on and off at a one second intervals. This indicates that:
+a. The fuel tank test is in progress.
+b. The tank is empty and ready for refueling.
+c. The tank is filled beyond its capacity.
+d. The system is inoperative.
+373. To add oil to the APU, oil is added:
+a. To the left side of the accessory section on the APU
+b. To the right side of the accessory section on the APU
+c. To a designated reservoir on the right side of the APU.
+d. To a designated reservoir on the left side of the APU.
+374. When connecting external pneumatic to the aircraft, what is the maximum pressure:
+a. 100 PSI
+b. 90 PSI
+c. 85 PSI
+d. 60 PSI
+375. To manually service the Hydraulic Reservoirs the 3 position selector valve needs to be moved to the correct position. The valve is located in the:
+a. Right Wheel well below the manual suction pump.
+b. Right Wheel well above the manual suction pump.
+c. Left Wheel well above the #1 electric pump.
+d. Left Wheel well below the #1 electric pump.
+@page 67
+376. To have several brake or parking brake applications the brake accumulator pressure must be :
+a. 1000 PSI
+b. 1500 PSI
+c. fully charged, 2800-3000 PSI
+d. greater than 500 PSI
+377. Chose the best answer. Takeoff stabalizer trim setting is chosen to produce:
+a. Reasonable rotation column forces
+b. An airplane that is nearly in trim at V2, engine out
+c. An airplane that is nearly in trim at V2 + 15, all engine
+d. All of the answers are correct
+378. At what fuel quantity would you see the amber IMBAL indication between main tank quantity displays on the Upper Display Unit?
+a. When main tanks differ by more than 200 pounds / 91kgs.
+b. When main tanks differ by more than 800 pounds / 363kgs.
+c. When main tanks differ by more than 1,000 pounds / 453kgs.
+d. When main tanks differ by more than 1,600 pounds / 726kgs.
+379. How many drain masts are installed on the bottom of the fuselage for the purpose of draining waste water from the lavatory wash basins and galleys?
+a. 1
+b. 2
+c. 3
+d. 4
+@page 68
+## Low Visibility Operations
+380. Which of the following system(s) must be operative for an autopilot approach in Cat II conditions:
+a. Two sources of electrical power(the APU may not be used as a substitute for the left or right source..
+b. 2 IRU's associated with the engaged autopilot in Align mode.
+c. 2 hydraulic systems (the standby system may be used as a substitute for the A or B system.
+d. FMA for each pilot.
+381. During a catagory IIIA approach, at 150 feet AGL, on Glideslope, with the weather at minimums, you notice a steady autopilot disengage warning light (stabilizer out of trim) You should:
+a. Continue the approach with autopilot engaged
+b. Disengage the autopilot and execute a manual landing.
+c. Disengage the autopilot and immediately execute a manual go-around.
+d. Lift cover and turn the alternate stabilizer trim switch to "on" position before continuing the approach.
+382. Which of the following systems is not required to be operative for a flight director (FD) approach in Cat II conditions:
+a. 2 sources of electrical power.
+b. 2 IRU's in ALIGN mode.
+c. 2 separate flight directors.
+d. 2 ADI displays supplied by different symbol generators.
+383. During a catagory II approach you notice at 500 feet AGL that there is no "FLARE" arm annunciation, you should:
+a. Continue the approach with the autopilot engaged.
+b. Disengage the autopilot and execute a manual level off.
+c. Disengage the autopilot and execute a manual landing or immediately execute a manual go-around.
+d. Engage the autopilot if disengaged and continue the approach.
+384. Maximum allowable crosswind for a dual channel catagory III landing is:
+a. 15 Knots
+b. 20 Knots
+c. 25 Knots
+d. 28 Knots
+@page 69
+385. For catagory IIIA operations, what altitude is the 737-6,7,800 certified to:
+a. 25 feet AGL and 700 feet RVR
+b. 50 feet AGL and 700 feet RVR
+c. 75 feet AGL and 700 feet RVR
+d. 100 feet AGL and 700 feet RVR
+386. You experience a flashing red autopilot disengage warning light and wailer while at 200 feet AGL on a catagory IIIA approach, (weather conditions at minimums), you should:
+a. Continue the approach with autopilot disengaged
+b. Engage the autopilot and execute a landing.
+c. Execute an immediate manual go-around.
+d. Engage standby autopilot and execute a go around.
+387. The airplane is approved for flight director or single autopilot operations to Cat I minimums with an engine initially inoperative if:
+a. Airplane is trimmed for the condition.
+b. Flight director and / or autopilot may be used.
+c. Autothrottle is disengaged.
+d. All of the answers are correct.
+388. The 737 is classified as a category ____ airplane for straight in approaches.
+a. A
+b. B
+c. C
+d. D
+389. For circling approaches, the 737 uses category ____ minima or the minima associated with the anticipated circling speed.
+a. A
+b. B
+c. C
+d. D
+390. ILS critical areas are restricted from all vehicle or aircraft operation anytime the weather at the airport is reported less than:
+a. 800 foot ceiling and / or 2 miles visibility.
+b. 600 foot ceiling and / or 2 miles visibility.
+c. 1000 foot ceiling and / or 2 miles visibility.
+d. 200 foot ceiling and / or 1/2 mile visibility.
+@page 70
+@page 71
+391. Cat II approaches may be conducted usi[ng:] (text cut off in scan)
+a. One autopilot
+b. Two autopilots
+c. Flight Director only
+d. All of the answers are correct.
+@page 72
+## Non-Normal Procedures
+392. Which one of the following is not a condition for aborting and engine start ?
+a. No N1 rotation before the engine start lever is raised to idle.
+b. No rise in oil temperature.
+c. No increase in, or a very slow increase in N1 or N2 after EGT indication.
+d. No oil pressure indication by the time the start lever is raised to idle.
+393. In order to clear fuel and cool the engine components during an aborted engine start you are to continue motoring the engine for:
+a. 30 seconds
+b. 60 seconds
+c. 90 seconds
+d. 2 minutes
+394. Your first action in an uncommanded roll or yaw is to:
+a. Disengage the autothrottle
+b. Disengage the yaw damper switch
+c. Maintain control of the airplane
+d. Engage the standby yaw damper
+395. During an inflight engine start you notice that the oil quantity is at zero and the N2 is below 8%, you should:
+a. Abort the start
+b. Continue the start, this is a normal indication for inflight restart.
+c. Increase airspeed before attempting another restart.
+d. Contact ATC and request a lower altitude for restart.
+396. After attempting to extinguish and engine fire, the engine overheat light remains illuminated, you should:
+a. Slip the aircraft away from the engine fire.
+b. No action is required, this is a normal indication .
+c. Rotate the fire handle in the opposite direction.
+d. Wait 30 seconds then rotate the fire handle in the opposite direction.
+397. You have started your descent to your destination and you notice the OFF SCHED DESCENT light illuminated.
+a. No action is necessary, if the airplane is returned to the airport of departure for landing.
+b. Indicates that the airplane descended before reaching the planned cruise altitude.
+c. Reset the flight altitude indicator if not landing at the airport of departure.
+d. All the answers are correct.
+@page 73
+398. You notice an engine COWL VALVE OPEN light that remains bright blue in flight.
+a. If the valve is closed you must avoid icing conditions.
+b. If the valve is open, and the air temperature is above 10 degrees C, limit thrust to 85% N1 if possible.
+c. If the valve is open and the air temperature is below 10 degrees C, limit the thrust on the affected engine to 80% N1 if possible.
+d. Engine shutdown is required.
+399. You notice and EEC ALTN light illuminated in flight, you should:
+a. No action is required.
+b. Limit thrust manually as thrust limiting is unavailable with autothrottle engaged.
+c. Shutdown the engine.
+d. Place both the EEC switches in the alternate mode.
+400. You have an engine oil temperature in the amber band, you should:
+a. Retard the thrust lever until the engine oil temperature is within normal operating range or the thrust lever is closed.
+b. If the temperature is in the amber band for more than 30 minutes, accomplish the ENGINE FAILURE / SHUTDOWN checklist.
+c. Accomplish the ENGINE FAILURE / SHUTDOWN checklist.
+d. Insure that the autothrottle is engaged.
+401. For an uncommanded yaw or roll you should:
+a. Insure that the autothrottle and autopilot is engaged, if yaw or roll continue, turn off the yaw damper switch.
+b. Contact ATC for lower altitude.
+c. Disengage the autopilot, keep wings level, disengage the autothrottle, if yaw or roll continue, turn your yaw damper switch off.
+d. Contact maintenance for further instructions.
+402. Recall items for an uncommanded rudder are:
+a. Autopilot disengage.
+b. Autothrottle disengage.
+c. Maintain control of the airplane with all available flight controls.
+d. All the answers are correct.
+@page 74
+403. For Passenger evacuation, what is the correct sequence of recall items for the first officer.
+a. Flap Lever - 40, Pressurization Mode-Selector - Man, Outflow valve - Open, Tower - Notify.
+b. Tower - Notify, Outflow valve - Open, Flap Lever - 40, Pressurization Mode-Selector - Man.
+c. Pressurization Mode-Selector - Man, Tower - Notify, Flap Lever - 40, Outflow valve - Open.
+d. Flap Lever - 40, Tower - Notify, Pressurization Mode-Selector - Man, Outflow valve - Open.
+404. What is the correct sequence of events for an unreliable airspeed indicator?
+a. AIRPLANE ATTITUDE / THRUST......ADJUST, PROBE HEAT......CHECK ON, MACH / AIRSPEED INDICATORS.....CROSS CHECK.
+b. PROBE HEAT......CHECK ON, MACH / AIRSPEED INDICATORS.....CROSS CHECK, AIRPLANE ATTITUDE / THRUST......ADJUST.
+c. AIRSPEED INDICATORS.....CROSS CHECK, AIRPLANE THRUST......ADJUST, PROBE HEAT......CHECK ON.
+d. AIRSPEED INDICATORS.....CROSS CHECK, PROBE HEAT......CHECK ON, MACH / AIRSPEED INDICATORS......CROSS CHECK.
+405. What are the recall items required for loss of thrust on both engines?
+a. ENGINE START SWITCHES ....FLT
+b. ENGINE START LEVERS.....CUTOFF.
+c. EGT decreasing: ENGINE START LEVERS.....IDLE DETENT.
+d. All of the answers are correct

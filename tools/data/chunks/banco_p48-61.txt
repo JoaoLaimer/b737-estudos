@@ -1,0 +1,447 @@
+@page 48
+## Fuel
+265. Center fuel tank fuel is used before main tank fuel because:
+a. center tank check valves open at a lower differential pressure than main tank check valves.
+b. center tank check valves open at a higher differential pressure than main tank check valves.
+c. center tank fuel pumps produce higher pressure than main tank pumps.
+d. main tank pumps cannot produce pressure until the center tank LOW PRESSURE lights illuminate and the center tank pumps are turned OFF.
+m: c
+266. The fuel quantity indication system:
+a. calculates and displays total fuel quantity.
+b. calculates the usable fuel quantity in each tank.
+c. displays fuel quantity in analog format only.
+d. calculates the usable fuel quantity in the main tanks.
+m: b
+267. The capacity of the center fuel tank is:
+a. greater than the capacity of the two main fuel tanks combined.
+b. greater than the capacity of either main fuel tank but less than the capacity of both main tanks together.
+c. is less than the capacity of either main tank
+d. is equal to the capacity of both main tanks combined.
+m: a
+268. There are CDS fuel alert indications for:
+a. fuel quantity low in the main tank, impending fuel filter bypass, more than 1000 pph (453 kg. per hour) fuel flow difference between engines.
+b. fuel quantity less than 2000 lbs. (907 kg.) in a main tank, both center tank fuel pumps producing low or no pressure with greater than 1600 lbs. (726 kg.) in the center tank, greater than 1000 lbs. (453 kg.) fuel difference between main tanks.
+c. fuel quantity low in center or main tank, either center tank fuel pump producing low or no pressure with greater than 1600 lbs. (726 kg.) fuel in the center tank, excessive fuel flow difference between engines.
+d. any fuel pump producing low or no pressure with the pump switch on, impending fuel filter bypass, greater than 1000 lbs. (453 kg.) fuel quantity difference between main tanks.
+m: b
+269. During cruise, both center tank fuel pumps have failed and the center tank fuel pump switches are OFF. You still have 700 lbs. (320 kg.) of fuel in the center tank and both main tanks are full. The Upper Display Unit will show:
+a. a LOW indication.
+b. a CONFIG indication.
+c. a pump LOW PRESSURE indication.
+d. None of the answers are correct.
+m: d
+@page 49
+270. You have 5,500 lbs. (2500 kg.) of fuel in the No. 1 main tank and 6750 lbs. (3060 kgs.) of fuel in the No. 2 main tank. You will see:
+a. a LOW indication below main tank No. 1 accompanied by a Master Caution light and system annunciation for fuel.
+b. an IMBAL indication below main tank No. 1 accompanied by a Master Caution light and system annunciation for fuel.
+c. an IMBAL indication below main tank No. 1 with no Master Caution light and no system annunciation for fuel.
+d. the fuel quantity arc and digits on main tank No. 2 turn amber.
+m: c
+271. In flight, below FL300, two fuel pump LOW PRESSURE lights for the No. 1 tank illuminate. What happens to the No. 1 engine?
+a. It receives fuel from main tank No. 2 automatically.
+b. It will shut down due to fuel starvation.
+c. It will continue to operate. Mechanical engine-driven fuel pumps provide suction feed in the event that normal electrical fuel pump operation is not available.
+d. It continues to operate using fuel through the center tank bypass valve.
+m: c
+272. The center tank scavenge jet pump operates when:
+a. both center tank fuel pump switches are turned OFF.
+b. the No. 1 main fuel tank is about 1/2 full and the main tank No. 1 forward pump is operating.
+c. the center fuel tank is about 2/3 full.
+d. either engine is operating.
+m: b
+273. In which fuel tanks are bypass valves located?
+a. The center tank.
+b. Both main tanks.
+c. All tanks.
+d. No tanks.
+m: b
+274. What is the condition of the VALVE OPEN light when the crossfeed selector is positioned OPEN and the crossfeed valve is closed?
+a. Illuminated dim blue.
+b. Illuminated bright blue.
+c. Illuminated amber.
+d. Extinguished.
+m: b
+275. What is the source of electrical power for the engine fuel shutoff valves?
+a. The Hot Battery Bus.
+b. The Battery Bus.
+c. The DC Standby bus.
+d. The AC Standby Bus.
+m: b
+@page 50
+276. Ground transfer of fuel between the tanks:
+a. is accomplished at the wing fueling station.
+b. is accomplished from the fuel control panel.
+c. is not possible.
+d. can only be accomplished if the center tank contains more than 8500 lbs. (3850 kg.) fuel.
+m: a
+277. During fuel balancing operations, fuel pump pressure should be supplied at all times. Without fuel pump pressure, thrust deterioration or engine flameout may occur above which altitude?
+a. 20,000 feet.
+b. 25,000 feet.
+c. 30,000 feet.
+d. 35,000 feet.
+m: c
+278. If the fuel quantity indication system is inoperative:
+a. manually compute VREF and enter it in the CDU.
+b. manually set VREF with the SPD REF switch.
+c. VREF will not be available.
+d. Enter and periodically update manually calculated fuel weight on the FMC PERF INIT page.
+m: d
+279. What causes the ENG VALVE CLOSED lights to illuminate bright blue?
+a. When the valve has seated in the position indicated by the switch position.
+b. When the valve is in transit or valve position and engine start lever or engine fire warning switch disagree.
+c. When AC power is removed, the lights illuminate bright blue as a warning.
+d. Turning either engine start switch to the "GND" position.
+m: b
+280. What is the power source for opening and closing the SPAR FUEL SHUTOFF VALVES?
+a. AC power from the Standby AC Bus
+b. DC Power from the Switched Hot Battery Bus
+c. DC power from the Hot Battery Bus.
+d. DC Power from the Main DC bus number 1.
+m: c
+281. Where is the fuel temperature sensor located?
+a. In Main Tank number 2.
+b. In the Center fuel tank.
+c. In Main Tank number 1.
+d. In the main fuel manifold.
+m: c
+@page 51
+282. What is the maximum tank fuel temperature?
+a. 49 degrees C.
+b. 43 degrees C
+c. 49 degrees F.
+d. 94 degrees F.
+m: a
+283. What is the minimum inflight tank fuel temperature?
+a. -49 degrees C or 3 degrees C above freezing point of fuel being used. Whichever is higher.
+b. -43 degrees C or 5 degrees C above freezing point of fuel being used. Whichever is higher.
+c. -43 degrees C or 3 degrees C above freezing point of fuel being used. Whichever is higher.
+d. -43 degrees F or 3 degrees F above freezing point of fuel being used. Whichever is higher.
+m: c
+284. What causes the Crossfeed VALVE OPEN light to illuminate bright blue?
+a. Crossfeed valve is in transit or valve position and crossfeed selector disagree.
+b. Crossfeed valve open with Crossfeed selector in open position.
+c. Crossfeed valve closed with Crossfeed selector in closed position.
+d. Crossfeed valve or Crossfeed selector inoperative.
+m: a
+285. When must the crossfeed valve be closed?
+a. Approach and landing.
+b. During climbs and descents.
+c. Only during ground operations.
+d. For takeoff and landing.
+m: d
+286. What powers the crossfeed valve?
+a. AC power through the Standby AC bus.
+b. DC power so with complete loss of AC power, fuel can be directed to both engines from any tank.
+c. AC power unless AC power is lost. Power source then shifts to DC power through the switched hot battery bus.
+d. AC power through Main AC bus 2.12.20
+m: b
+287. What causes the FILTER BYPASS light to illuminate?
+a. Complete filter obstruction due to contaminants.
+b. Fuel is bypassing the filter.
+c. Fuel filter has malfunctioned causing fuel to be routed around it.
+d. Impending fuel filter bypass due to a contaminated filter.
+m: d
+@page 52
+288. What causes the center tank fuel pump LOW PRESSURE light to illuminate?
+a. Fuel pump output pressure is low with the FUEL PUMP switch ON.
+b. Fuel pump output pressure is low or fuel pump switch is OFF.
+c. Turning the center tank fuel pump switches OFF.
+d. Fuel pump output pressure is low.
+m: a
+289. What causes the center tank fuel pump LOW PRESSURE light to extinguish?
+a. Turning FUEL PUMP switch ON.
+b. Turning the crossfeed valve switch to the open position with main tank FUEL PUMP switches in the on position.
+c. Center tank FUEL PUMP switch OFF, or FUEL PUMP switch ON and output pressure is normal.
+d. Using the main tank boost pumps to replenish center tank fuel quantity.
+m: c
+290. How is the center tank fuel pump LOW PRESSURE light different from the main tank fuel pump LOW PRESSURE lights?
+a. Main tank fuel pump LOW PRESSURE lights illuminate only when switches are ON and output pressure is low.
+b. Main tank fuel pump LOW PRESSURE lights illuminate when output pressure is low, regardless of switch position.
+c. Main tank fuel pump LOW PRESSURE lights illuminate only when fuel quantity in main tanks drops below 2000 pounds.
+d. Main tank fuel pump LOW PRESSURE lights extinguish when switches are turned OFF.
+m: b
+291. The center wing tank fuel scavenge jet pump transfers fuel remaining in the center wing into which main tank?
+a. Number 2 main tank.
+b. Both number 1 and number 2 main tanks.
+c. Number 1 main tank.
+d. Neither. Fuel is pumped directly to the hydro mechanical units.
+m: c
+292. When AC fuel pumps are not operating, fuel for the APU is suction fed from which tank?
+a. Number 2 main tank.
+b. The center fuel tank.
+c. Number 1 or Number 2 main tanks depending on which has more fuel.
+d. Number 1 main tank.
+m: d
+@page 53
+293. What does an illuminated main tank fuel pump LOW PRESSURE light indicate?
+a. Low fuel pressure in the affected tank.
+b. Fuel pump switch is OFF.
+c. The fuel pump output pressure is low.
+d. Fuel pump switch is OFF and /or the fuel pump output pressure is low.
+m: d
+294. What powers the center wing and main tank fuel pumps?
+a. AC powered. Therefore with a complete loss of AC power, the engines are being suction fed.
+b. DC powered. Therefore with a loss of AC power, the pumps will still be powered by the Standby power system.
+c. AC primary with the DC Standby power system as a backup in case of AC failure.
+d. DC Hot Battery Bus to enable pump operation at any time.
+m: a
+295. What is the defueling valve used for?
+a. The defueling valve, located on the trailing edge of the starboard wing is used for Emergency fuel jettisoning.
+b. The defueling valve, located outboard of the number 2 engine, is used for defueling and tank to tank transfer operation.
+c. The defueling valve, located on the outboard trailing edge of the port wing is used to defuel the aircraft and to jettison fuel in specified non-normal situations.
+d. The defueling valve, located on the aft section of the APU fuel manifold is used to drain fuel from the APU fuel manifold for maintenance operations.
+m: b
+296. Can tank to tank transfer of fuel be accomplished in flight?
+a. Yes.
+b. No.
+c. Yes, but only from center tank to either main tank. Main tank fuel can not be transferred.
+d. Yes, but only from one main tank to another. Fuel can not be transferred to or from the center tank.
+m: b
+297. Which fuel tank pumps produce greater pressure?
+a. Wing tank pumps produce greater pressure at all times.
+b. Main tank pumps until main tank fuel quantity decreases below 200 pounds (91kgs), then wing tank pumps produce greater pressure to prevent cavitation of center tank fuel pumps.
+c. Wing tank pumps produce greater pressure until 200 pounds (91kgs) remain in each tank in order to use wing tank fuel first.
+d. Center wing tanks produce greater pressure overriding the main tank pumps in the fuel manifold. Therefore the center wing fuel will be used to pressure feed the engines before the main tank fuel is used.
+m: d
+@page 54
+298. At what fuel quantity would you see the amber LOW indication on the Upper Display Unit?
+a. Center tank below 2,000 pounds (907kgs).
+b. Either main tank below 2,500 pounds (1134kgs).
+c. Either main tank less than 2,000 pounds.
+d. Any tank below 2,000 pounds.
+m: c
+299. When is the CONFIG indication inhibited?
+a. When the center tank quantity is less than 800 pounds (363kgs).
+b. When the center tank quantity is less than 200 pounds (91kgs).
+c. When the center tank boost pumps are turned off.
+d. From takeoff (ground speed > 80 kts) until 30 seconds after touchdown.
+m: a
+300. Random fuel imbalances must not exceed ______ for taxi, takeoff, flight or landing.
+a. Zero (0).
+b. 200 pounds / 91kgs.
+c. 800 pounds / 363kgs.
+d. 1,000 pounds / 453kgs.
+m: d
+301. If the center tank contains more than 1000 pounds (453kgs), what must be true of the main tank fuel quantity?
+a. Main tanks must be full.
+b. Main tanks must be at least 2/3 full.
+c. Main tanks can be no more than half empty.
+d. Main tanks must have a minimum of 1,676 pounds (760kgs) in each tank.
+m: a
+302. The engine fuel shutoff valves:
+a. are controlled by both the engine fire warning switch and the engine start lever; however, the spar fuel shutoff valves are controlled only by the engine start lever.
+b. are the only fuel shutoff valves with an associated blue light on the forward overhead fuel panel.
+c. and the spar fuel shutoff valves require AC power to operate.
+d. and the spar fuel shutoff valves close whenever their respective engine fire warning switch is pulled or engine start lever is placed to CUTOFF.
+m: d
+303. On the ground with a 1100 pound fuel difference in the main tanks, would you see the IMBAL indication?
+a. No. It is inhibited when the airplane is on the ground.
+b. Yes. The difference is greater than 1,000 pounds / 453kgs.
+c. Yes. The difference is greater than 800 pounds / 363kgs.
+d. No. The difference must exceed 1,600 pounds / 726kgs.
+m: a
+@page 55
+## Hydraulics
+309. The STANBY LOW QUANTITY light illuminates, what other indication will you have?
+a. System A quantity between 3/4 and RF (refill) indication
+b. Both master caution lights and the flight control annunciator light will illuminate.
+c. Both system B pump overheat lights illuminated.
+d. Illumination of the low pressure standby hydraulic amber light.
+310. The refill indication (RF) is displayed adjacent to it's respective hydraulic system quantity:
+a. automatically when the hydraulic quantity of the respective system is below 88%.
+b. at all times.
+c. when the hydraulic quantity is below 76% in either system and valid only when the airplane is on the ground with both engines shutdown or after landing with flaps up during taxi-in.
+d. only during the MASTER CAUTION system recall.
+311. If a leak occurs in the B system, the Standby hydraulic system will:
+a. leak to zero capacity.
+b. leak to 64% capacity.
+c. leak to 76% capacity.
+d. A leak in the B system has no effect on the standby hydraulic system.
+312. When the system B engine-driven hydraulic pump pressure is lost, the Power Transfer Unit (PTU) supplies an additional volume of hydraulic fluid to operate the:
+a. trailing edge flaps.
+b. alternate landing gear transfer unit.
+c. autoslats and leading edge flaps and slats at the normal rate.
+d. outboard spoilers.
+313. Autoslats are normally powered by :
+a. system B.
+b. system A pressure.
+c. all of the answers are correct
+d. standby system.
+314. Pulling the No. 2 engine fire warning switch shuts off hydraulic fluid to:
+a. the engine-driven pump in system A.
+b. the engine-driven pump in system B.
+c. both engine-driven pumps.
+d. both electric hydraulic pumps.
+@page 56
+315. The standby hydraulic system provides back-up power for:
+a. the outboard spoilers, rudder and thrust reversers.
+b. thrust reversers, rudder, leading edge flaps and slats (extend only) and standby yaw damper.
+c. the inboard spoilers, rudder and thrust reversers.
+d. the alternate brakes, rudder, thrust reversers, and standby yaw damper.
+316. If a leak occurs in the standby system:
+a. system B fluid level indication decreases and stabilizes at approximately 72% full.
+b. the standby reservoir quantity decreases to zero.
+c. All the answers are correct
+d. The LOW QUANTITY light illuminates when the standby reservoir is approximately half empty.
+317. The amber Standby Hydraulic System LOW PRESSURE light is armed:
+a. at all times.
+b. only when either FLT CONTROL switch is moved to STBY RUD.
+c. only when the ALTERNATE FLAPS switch is moved to ARM.
+d. only when standby pump operation has been selected or the automatic standby function is activated.
+318. During normal operations, variations in hydraulic quantity indications occur when:
+a. the system becomes pressurized after engine start.
+b. raising or lowering the landing gear or leading edge devices.
+c. cold soaking occurs during long periods of cruise.
+d. all the answers are correct.
+319. If the system A engine-driven hydraulic pump (amber) annunciator light illuminates:
+a. position the hydraulic pump switch to OFF.
+b. pull the No. 1 engine fire warning switch.
+c. disconnect the No. 1 IDG.
+d. monitor system B pressures.
+320. What is the minimum fuel for ground operation of the electric hydraulic pumps?
+a. 1000 lbs. (453 kgs.) in the related main tanks.
+b. 1600 lbs. (726 kgs.) in both main tanks.
+c. 1676 lbs. (760 kgs.) in the related main tanks.
+d. 1676 lbs. (760 kgs.) in the center tank.
+@page 57
+321. The system B engine-driven pump supplies the volume of hydraulic fluid needed to operate the landing gear transfer unit when:
+a. either main landing gear is not up and locked.
+b. the No. 1 engine RPM drops below a limit value.
+c. airborne with the landing gear lever positioned up.
+d. All conditions must exist together.
+322. The standby hydraulic system can be activated manually or automatically and uses a single electric motor driven pump to power:
+a. the rudder and thrust reversers
+b. all of the answers are correct
+c. the leading edge flaps and slats (extend only).
+d. standby yaw damper
+323. If No. 1 engine fails and the APU generator is inoperative, what hydraulic pumps are operational?
+a. One system A electric pump, One system B engine-driven pump and the standby pump.
+b. Two system A pumps, two system B pumps and no standby hydralic pump.
+c. One system A engine-driven pump, two sytem B pumps and the standby pump.
+d. One system B electric pump, and standby hydralic pump.
+324. With the loss of hydraulic System B, (System A operating normally) and flaps up:
+a. main yaw damper functions are available as long as hydraulic System A is providing normal pressure and the YAW DAMPER switch is ON.
+b. With the loss of hydraulic System B, (System A operating normally) and flaps up: yaw damper functions are available as long as hydraulic System A is providing normal pressure and the YAW DAMPER switch is ON.
+c. main and standby yaw damper functions are inoperative.
+d. standby yaw damper functions are available if the FLT CONTROL B Switch is placed toSTBY RUD and the YAW DAMPER Switch is reset to ON.
+325. An Engine Driven hydraulic pump supplies approximately ______times the volume of an electric hydraulic pump.
+a. 4 times
+b. 2 times
+c. 3 times
+d. 5 times
+@page 58
+326. What does the Standby Hydraulic LOW QUANTITY light illuminated indicate:
+a. Reservoir is below 76%
+b. Reservoir is below 54%
+c. Reservoir is empty
+d. Low-quantity in the standby hydraulic reservoir.
+327. With a loss of system A hydraulic and the system A FLIGHT CONTROL switch in the STBY RUD position, what are some of the inoperative items?
+a. Autopilot B, yaw damper, alternate nose wheel steering, normal brakes, flight spoilers (2 each wing).
+b. Ground spoilers, flight spoilers (2 each wing), Autopilot A, normal nose wheel steering and alternate brakes.
+c. Standby rudder, power transfer unit (PTU), autoslats and trailing edge flaps.
+d. None of the above.
+328. With the loss of system B hydraulic fluid and the system B FLIGHT CONTROL switch to STBY RUD, what allows the movement of trailing edge flaps?
+a. A system pressure.
+b. Standby hydraulic system pressure.
+c. Power Transfer Unit (PTU).
+d. Electric motor.
+329. System A and B hydraulic fluid is cooled by:
+a. air provided by the recirculation fans.
+b. heat exchangers in the left and right packs.
+c. heat exchangers located in the main fuel tanks
+d. None of the above.
+330. If a leak develops in system B (either pump, line or component), the quantity decreases to:
+a. 76%
+b. 20%
+c. approximately zero and B pressure is lost.
+d. B system is self sealilng and any leak would stop.
+@page 59
+## Landing Gear
+331. When the manual extension access door is open:
+a. manual landing gear extension is possible with landing gear lever in any position.
+b. normal landing gear extension is still possible if hydraulic system B pressure is available.
+c. landing gear retraction is enabled.
+d. none of the answers are correct.
+332. Fittings located in the wheel well ring opening of each main gear wheel well:
+a. are intended to provide automatic braking to main gear wheels during retraction.
+b. provide positive uplock during main gear retraction.
+c. are intended to provide protection to wheel well components during gear retraction by preventing a gear with a spinning tire and loose tread from entering the wheel well.
+d. allow the landing gear transfer unit to use hydraulic system B pressure to raise the gear if hydraulic system A fails.
+333. Which pressure is indicated by the hydraulic brake pressure indicator?
+a. Normal pressure of 3500 psi.
+b. A maximum pressure of 3500 psi.
+c. A normal pressure of 2000 psi.
+d. A normal precharge of the brake accumulator of 2000 psi.
+334. Both normal and alternate brake systems provide:
+a. skid, locked wheel, touchdown and hydroplane.
+b. skid and hydroplane only.
+c. skid, locked wheel and hydroplane only.
+d. None of the above are correct.
+335. If a landing is made with RTO selected (AUTO BRAKE select switch is not cycled through OFF):
+a. automatic braking action occurs at the RTO level.
+b. automatic braking occurs at the MAX level.
+c. braking action occurs and the AUTO BRAKE DISARM light illuminates three seconds after touchdown.
+d. no automatic braking action occurs and the AUTO BRAKE DISARM light illuminates two seconds after touchdown.
+@page 60
+336. Landing autobrake settings may be selected after touchdown:
+a. however, the AUTO BRAKE DISARM light will illuminate.
+b. however, autobrake action will occur only when both thrust levers are retarded to reverse thrust range.
+c. prior to decelerating through 60 knots groundspeed.
+d. after decelerating through 60 knots groundspeed.
+337. After braking has started, which of the following pilot actions will disarm the autobrake system immediately and illuminate the AUTO BRAKE DISARM light:
+a. moving the SPEED BRAKE lever to the down detent position.
+b. advancing the forward thrust lever(s), except during the first two seconds after touchdown for landing.
+c. applying manual brakes.
+d. all of the answers are correct.
+338. The air/ground system receives air/ground logic signals from:
+a. four sensors, two on each main landing gear.
+b. three sensors, one on each landing gear.
+c. six sensors, two on each landing gear.
+d. three laser signal generators, one on each landing gear.
+339. What system normally provides hydraulic pressure for nose wheel steering?
+a. System A.
+b. System B.
+c. The Standby System.
+d. The nose wheel steering accumulator.
+340. If the nose gear steering lockout pin is not installed for pushback or towing:
+a. the system B hydraulic pumps must be placed OFF.
+b. movement of the nose wheel is possible greater than 78 degrees left or right of center.
+c. the system A hydraulic pumps must be placed OFF.
+d. system A and B must be pressurized.
+341. Which of the following is not part of the braking system?
+a. Antiskid protection.
+b. The parking brake.
+c. The brake accumulator.
+d. The nose wheel brakes.
+@page 61
+342. Which of the following conditions must exist to arm the RTO mode prior to takeoff?
+a. all of the answers are correct.
+b. Wheel speed less than 60 knots.
+c. Forward thrust levers positioned to IDLE.
+d. The AUTO BRAKE switch positioned to RTO.
+343. What could cause the amber ANTISKID INOP light to illuminate?
+a. The AUTO BRAKE select switch positioned to OFF.
+b. A system fault has been detected by the antiskid monitoring system.
+c. Brake accumulator pressure is in the red band.
+d. System B pressure is low.
+344. What airspeed must be considered with a wheel well fire situation?
+a. The extend limit speed of 280K/.72M.
+b. The retract landing gear speed of 245 knots maximum.
+c. 250 KIAS at all altitudes.
+d. The extend limit speed of 270 knots/.82M.
+345. What happens if you reject a takeoff after reaching 90 knots with the autobrakes in RTO?
+a. Maximum braking pressure is applied when thrust levers are retarded to idle.
+b. Automatic braking when reverse thrust selected.
+c. None of the answers are correct.
+d. The AUTO BRAKE DISARM light will illuminate.
+346. TF The brake pressure accumulator also provides pressure to maintain the parking brake when both normal and alternate braking pressure are lost.
+347. Hydraulic pressure from System B supplies a volume of hydraulic fluid required to raise the landing gear at a normal rate when:
+a. the landing lever is positioned up.
+b. either main landing gear is not up and locked.
+c. when airborne and the No. 1 engine RPM drops below a limit value (i.e. engine number 1 fails),
+d. all of the answers are correct.
+348. Alternate brake system provides antiskid protection:
+a. to wheel pairs.
+b. to individual wheels.
+c. to inboard antiskid valve of each wheel pair.
+d. none of the answers are correct.

@@ -1,0 +1,556 @@
+## Airplane General, Emergency Equipment, Doors, Windows
+1. Which statement is correct regarding Emergency (EMER) EXIT LIGHTS switch positions?
+a. The OFF position prevents emergency light system operation if the airplane electrical power fails or is turned off.
+b. The ARMED position illuminates all emergency lights if AC bus No. 1 fails.
+c. The ON position illuminates only the emergency lights in the galleys.
+d. The ON position illuminates only the flight deck emergency lights.
+2. The Oxygen Mask Release Levers when squeezed and pulled:
+a. lock the masks in their stowage boxes.
+b. activates the oxygen and microphone when the stowage box door opens.
+c. inflate the mask harness when the left lever is squeezed.
+d. activate oxygen flow momentarily to test the regulator.
+3. Servicing of the water system is:
+a. from an exterior panel located on the bottom right side of the aft fuselage.
+b. requires DC power.
+c. gravity fed from external sources.
+d. from an exterior panel located on the aft left side of the airplane.
+4. On the flight deck, where is the flight crew oxygen pressure displayed?
+a. At the oxygen cylinder.
+b. At the flight crew oxygen shutoff valve.
+c. On the flight crew oxygen pressure indicator on the aft overhead panel.
+d. Behind the Captain's seat on the P-18 panel.
+5. At what cabin altitude is the passenger oxygen system automatically activated?
+a. 10,000 feet.
+b. 12,500 feet.
+c. 14,000 feet.
+d. 17,000 feet.
+6. The PASS OXY ON light illuminates. What does this indicate?
+a. The passenger oxygen system pressure is low.
+b. The passenger oxygen quantity is low.
+c. The passenger oxygen system is activated and masks have dropped.
+d. The OVERHEAD annunciator light is extinguished on the Master Caution system.
+7. Interior emergency exit lights are located:
+a. in the lower inboard corner of the stowage bins.
+b. over the entry / service doors and overwing emergency hatches.
+c. in the ceiling.
+d. All of the answers are correct.
+8. What happens with the NO SMOKING switch in AUTO?
+a. The NO SMOKING signs illuminate when the landing gear is extended.
+b. The NO SMOKING signs illuminate when the flaps are extended.
+c. The NO SMOKING signs extinguish when the flaps are retracted.
+d. The NO SMOKING signs illuminate when the landing gear is retracted.
+9. The emergency exit light switch in the ARMED position:
+a. activates the emergency light system with APU generator power only.
+b. illuminates all the emergency lights all the time.
+c. illuminates all interior and exterior emergency lights if there is a loss of electrical power on DC bus No. 1, or if AC power has been turned off.
+d. can be reset by going from ON to ARMED.
+10. Lower cargo compartments are:
+a. designed and constructed to satisfy FAA category class A compartment requirements.
+b. designed to completely confine a fire without endangering the safety of the airplane or its occupants.
+c. on the lower left side of the fuselage.
+d. All of the answers are correct.
+11. During pilot seat adjustment, a sight reference indicating proper adjustment includes:
+a. the "T" below the outboard display unit is visible.
+b. sight along the upper surface of the glareshield with a small amount of the airplane nose structure visible.
+c. an unobstructed view of the CDS display.
+d. All of the answers are correct.
+12. With the FASTEN BELTS switch in the AUTO position the FASTEN SEAT BELTS and RETURN TO SEAT signs will:
+a. Only be illuminated in flight.
+b. be illuminated when the flaps or gear are extended.
+c. be extinguished when the flaps or gear are retracted.
+d. be illuminated when the flaps or gear are extended or retracted.
+13. The retractable landing lights are located:
+a. On each wingtip
+b. In each wing leading edge
+c. In each wing root
+d. In the lower fuselage
+14. An illuminated Overwing Exit Annunciation on the overhead panel indicates:
+a. An overwing escape slide is not armed
+b. A related overwing exit is not closed and locked.
+c. A related flight lock failed to engage when commanded locked.
+d. A related overwing exit is not closed and locked or a related flight lock failed to engage when commanded locked.
+15. The overwing emergency exits lock when:
+a. the airplane air/ground logic indicates that the airplane is in the air or both thrust levers are advanced.
+b. either engine is running.
+c. three of the four Entry/Service doors are closed.
+d. all of the above conditions exist.
+16. The cargo compartments on the 737 NG are fire containment compartments designated as:
+a. Class A
+b. Class B
+c. Class C
+d. Class D
+17. A flight attendant reports that there is a paper fire in the cabin. Which type of fire extinguisher should be used on the fire?
+a. Water (H2O)
+b. Nitrous Oxide (NO2)
+c. Carbon Dioxide (CO2)
+d. BCF (Halon 1211)
+18. The flight crew oxygen mask EMERGENCY/Test selector when rotated to the EMERGENCY position:
+a. supplies 100% oxygen under positive pressure at all cabin altitudes.
+b. tests the positive pressure supply to the regulator.
+c. provides a mixture of ambient air with oxygen on demand.
+d. supplies 100% oxygen only at high altitudes.
+19. Emergency access to the flight deck from outside the airplane is accomplished:
+a. Through the captains number two window only
+b. Through the first officers number two window only
+c. Through the captains or first officers number two windows
+d. Through a special emergency hatch
+## Air Systems
+20. The overboard exhaust valve (OEV):
+a. Allows for increased ventilation in the smoke removal configuration.
+b. Inflight the overboard exhaust valve is normally open and exhaust air is diffused to the lining of the forward cargo compartment.
+c. The overboard exhaust valve remains closed if both pack switches are in high.
+d. All answers are correct.
+21. What is the position of the isolation valve when the ISOLATION VALVE switch is in AUTO?
+a. That depends on the position of the APU bleed switch.
+b. The isolation valve is always closed.
+c. The isolation valve automatically modulates between open and closed, depending on pneumatic load.
+d. Open if either engine BLEED air or air conditioning PACK switch positioned OFF.
+22. When making a no engine bleed takeoff and an engine failure occurs, when will the bleed air switch be positioned to ON?
+a. Prior to 400 feet above the ground.
+b. After passing through 2000 feet above the ground.
+c. When reaching 1500 feet or until obstacle clearance high has been attained.
+d. At not less than 400 feet, and prior to 2000 feet above field elevation.
+23. The maximum cabin differential pressure (relief valves) is:
+a. 7.8 psi.
+b. 7.1 psi.
+c. 8.3 psi.
+d. 9.1 psi.
+24. The Cabin Pressurization panel MANUAL light is illuminated green, what does this indicate?
+a. The manual outflow valve is full open.
+b. The aircraft is in an off - scheduled descent.
+c. The pressurization system is now in the manual mode.
+d. The manual outflow valve is full closed.
+25. The bleed air duct pressure indicator:
+a. Cannot indicate external air pressure.
+b. Indicates both temperature and pressure in the bleed air duct.
+c. Is AC operated.
+d. Is DC operated.
+26. The blue RAM DOOR FULL OPEN light illuminates:
+a. When the airplane is in flight with the landing gear extended.
+b. When the airplane is in flight with the packs in HIGH.
+c. When the airplane is not in flight with the packs in AUTO.
+d. When the ram door is in the full open position.
+27. The amber OFF SCHEDULE DESCENT light illuminates. What does this indicate?
+a. The pressurization controller is unable to maintain cabin pressure.
+b. The airplane has descended before reaching the planned cruise altitude set in the FLT ALT indicator.
+c. The pressurization controller has failed and will automatically shift to the ALTN mode.
+d. All the answers are correct.
+28. What is the main source of conditioned air for the flight deck?
+a. The right air conditioning pack.
+b. The left air conditioning pack.
+c. Both air conditioning packs.
+d. Excess air from the left pack that is upstream of the mix manifold.
+29. The amber DUAL BLEED light indicates:
+a. a possible APU back pressure condition and thrust must be limited to IDLE.
+b. the isolation valve is open.
+c. overpressure of the left and right bleed air systems.
+d. the APU bleed air switch is ON and both bleed air switches are ON.
+30. What systems rely on the bleed air system for operation?
+a. Air conditioning/Pressurization, Wing Anti-ice, Fuel tanks.
+b. Wing Anti-ice, APU, engine starting.
+c. APU, engine starting, Air conditioning/Pressurization.
+d. Engine starting, Air conditioning / Pressurization, Wing and Engine Anti-ice, hydraulic reservoirs and water tank pressurization.
+31. What happens when the WING-BODY OVHT TEST switch is pressed?
+a. Both of the amber WING-BODY OVHT lights illuminate.
+b. Both of the amber PACK TRIP OFF lights illuminate.
+c. Both of the amber BLEED TRIP OFF lights illuminate.
+d. All answers are correct.
+32. With the engine bleed air switch ON, how are the engine bleed air valves powered?
+a. They are AC activated and pressure operated.
+b. They are DC activated and pressure operated.
+c. They are pressure activated and AC operated.
+d. They are pressure activated and DC operated.
+33. What causes the PACK light to illuminate?
+a. Failure of either primary or standby pack control.
+b. Temperature upstream of the pack has exceeded limits.
+c. Failure of both primary and secondary pack controls
+d. Excessive air pressure in the pack.
+34. What causes the amber PACK TRIP OFF light to illuminate? (-300/500/600/700)
+a. The temperature in the pack has exceeded limits.
+b. Selecting MANUAL with the related pack control.
+c. The temperature upstream of the related pack has exceeded limits.
+d. None of the answers are correct.
+35. What fault indications can be reset with the TRIP RESET switch?
+a. BLEED TRIP OFF.
+b. PACK TRIP OFF.
+c. DUCT OVERHEAT.
+d. All of the answers are correct.
+m: d
+36. In the PACK TRIP OFF non-normal procedure, the crew selects a warmer temperature in order to:
+a. Reduce cabin air outflow.
+b. Reduce the workload on the other pack.
+c. Reduce the workload on the affected air conditioning pack.
+d. Reduce the air flow through the air mix valves.
+m: c
+37. The recirculation fan:
+a. Is driven by a DC motor.
+b. Increases airflow at greater cabin differential pressures.
+c. Reduces air conditioning pack load and engine bleed air demand.
+d. Provides overheat detection downstream of the packs.
+m: c
+38. A DUCT OVERHEAT will cause:
+a. The air mix valves to drive to full cold.
+b. The air mix valves to drive to full hot.
+c. An automatic shutdown of the pack.
+d. A BLEED TRIP OFF condition.
+m: a
+39. Illumination of the amber AUTO FAIL light indicates any of the following has occured.
+a. loss of both AC and DC power.
+b. the backup control has failed.
+c. pressurization mode selector is in the manual mode.
+d. loss of DC power.
+m: d
+40. TF The BLEED TRIP OFF light indicates excessive engine bleed air pressure or temperature.
+41. TF The amber DUAL BLEED light indicates a possible APU back pressure condition and thrust must be limited to IDLE.
+42. What fault indications can be reset with the TRIP RESET switch?
+a. BLEED TRIP OFF.
+b. PACK.
+c. ZONE TEMP.
+d. All of the answers are correct.
+m: d
+43. In the PACK non-normal procedure, the crew selects a warmer temperature in order to:
+a. reduce cabin air outflow.
+b. reduce the workload on the other pack.
+c. reduce the workload on the affected air conditioning pack.
+d. reduce the airflow through the air mix valves.
+44. A ZONE TEMP amber light indicates on the Master Caution Recall: (-400/-800/-900)
+a. automatic shutdown of the pack.
+b. failure of both the flight primary and secondary standby temperature control.
+c. trim air modulating valve has failed.
+d. failure of the flight deck primary or standby temperature control.
+m: d
+45. Illumination of the amber BLEED TRIP OFF Light indicates what valve has automatically closed?
+a. Modulating and shutoff valve.
+b. Related engine bleed air valve
+c. Isolation valve.
+d. All of the above are correct.
+m: b
+## Anti-Ice, Rain
+46. The rain removal system consists of:
+a. a permanent rain repellent coating on the windshields and wipers.
+b. a bottled solution located behind the Captain's seat.
+c. rain repellent switches located on the forward overhead panel.
+d. all of the answers are correct.
+m: a
+47. Refer to the thermal anti-ice (TAI) Upper Display Unit indications. What does a TAI indication shown at the top left side of each display indicate?
+a. If it is amber; an over temperature condition exists in the duct downstream of the engine cowl anti-ice valve.
+b. If it is green; the cowl anti-ice valve is closed and the related engine anti-ice switch is OFF.
+c. If it is green; the cowl anti-ice valve(s) is open.
+d. All of the answers are correct.
+m: c
+48. The window heat PWR TEST:
+a. must be tested before each flight.
+b. tests the L1 and R1 windows only.
+c. verifies operation of the window heat system.
+d. can be used if all green window heat lights are on.
+m: c
+49. When are the ENGINE ANTI-ICE switches turned ON if icing conditions exist on the ground?
+a. When cleared onto the runway.
+b. During taxi out.
+c. After takeoff.
+d. During the after engine start procedure.
+m: d
+50. Which window(s) are heated with the LEFT FWD WINDOW HEAT switch ON?
+a. L2, L3, L4, L5.
+b. L1, L2, L3.
+c. L1, L2, L3, L4, L5.
+d. L1 only.
+m: d
+51. When do you use wing anti-ice?
+a. On the ground when icing conditions exist or are anticipated.
+b. As a de-icer or anti-icer in flight.
+c. In flight, prior to ice accumulation.
+d. All the answers are correct.
+m: d
+52. What is the maximum airspeed limit with a WINDOW OVERHEAT situation?
+a. 250 KIAS.
+b. 280 KIAS.
+c. 250 KIAS below 10,000 feet.
+d. 280 KIAS below 10,000 feet.
+m: c
+53. The R ELEV PITOT light is illuminated. What does this indicate?
+a. The right elevator pitot probe is blocked.
+b. A malfunction in the pitot probe system.
+c. The right elevator pitot probe is not heated.
+d. The related probe is heated.
+54. The windshield wipers maintain a clear area on the flight deck forward windows. Which of the following statements is correct?
+a. Each wiper is operated by a separate control.
+b. Windshield wipers are hydraulically operated and electrically controlled.
+c. Windshield wipers may be operated on a dry windshield.
+d. None of the answers are correct.
+m: a
+55. How are the alpha vanes heated?
+a. By actuating the LEFT or RIGHT FWD window heat switches.
+b. Whenever wing anti-ice is being used.
+c. Whenever the alternate static ports are heated.
+d. By actuating the A and B PROBE HEAT switches.
+m: d
+56. Which pitot probes and sensors are not heated?
+a. The elevator pitot probes.
+b. The static ports.
+c. The Captain's pitot probe.
+d. The First Officer's pitot probe.
+m: b
+57. Each cowl anti-ice valve is:
+a. Automatically actuated by the Ice Detection System when ice is detected.
+b. Electrically controlled and pressure actuated.
+c. Automatically closed when the thrust levers are in the takeoff position
+d. AC motor operated
+m: b
+58. The wing anti-ice system provides bleed air to:
+a. All leading edge slats.
+b. Three inboard leading edge slats.
+c. All leading edge slats and flaps.
+d. The three outboard leading edge slats.
+m: b
+59. Illumination of an amber COWL ANTI-ICE light indicates:
+a. an overpressure condition.
+b. an overtemperature or overpressure condition.
+c. the related cowl anti-ice valve is open.
+d. the cowl anti-ice valve position disagrees with the respective engine anti-ice switch position.
+m: a
+## Automatic Flight
+60. After lift-off, the A/T remains in THR HLD until:
+a. 400 feet Radio Altitude.
+b. 800 feet Radio Altitude.
+c. 400 feet Radio Altitude and 18 seconds after lift-off.
+d. 800 feet Radio Altitude and 18 seconds after lift-off.
+m: b
+61. When control wheel pressure is released during CWS roll operation, the airplane will roll wings level when the bank angle is:
+a. 5 degrees or less.
+b. 6 degrees or less.
+c. 10 degrees or less.
+d. 15 degrees or less.
+m: b
+62. The Automatic Flight System (AFS) consists of:
+a. None of the answers are correct.
+b. the Control Display Unit (CDU) and Flight Management Computer (FMC).
+c. two individual flight control computers (FCC).
+d. the autopilot flight director system (AFDS) and the autothrottle (A/T).
+m: d
+63. In normal operation, what provides the A/T system with N1 limit values?
+a. The A/T computer.
+b. The AFDS.
+c. The FMC.
+d. The ADIRUs.
+m: c
+64. Which statement is true of the autothrottle?
+a. The A/T moves the thrust levers with a separate servo motor on each thrust lever.
+b. The A/T can be manually overridden.
+c. The A/T will reduce thrust toward idle at 27 feet RA.
+d. All of the answers are correct.
+m: d
+65. During a dual autopilot ILS approach, at which Radio Altitude should the FLARE mode engage?
+a. 300 feet.
+b. 200 feet.
+c. 150 feet.
+d. 50 feet.
+m: d
+66. Which A/T modes permit manual thrust changes without A/T interference?
+a. GA and ARM.
+b. N1 and ARM.
+c. THR HLD and ARM.
+d. Only THR HLD.
+m: c
+67. Which mode must be armed before the second autopilot can be selected?
+a. VNAV.
+b. VOR/LOC.
+c. APP.
+d. LNAV.
+m: c
+68. Which of the following occurs when a TO/GA switch is pressed below 2000 feet Radio Altitude during a single autopilot ILS approach?
+a. The autopilot disengages.
+b. The A/T (if armed) engages in GA mode.
+c. The A/T (if armed) advances thrust levers to a reduced go-around N1.
+d. All the answers are correct.
+m: d
+69. What pitch mode is annunciated after takeoff when the autopilot is first engaged in CMD?
+a. CWS P.
+b. MCP SPD.
+c. VNAV.
+d. V/S.
+m: b
+70. What is the minimum altitude for selecting CMD on the second autopilot during a dual channel A/P approach?
+a. 2000 feet RA.
+b. 1500 feet RA.
+c. 800 feet RA.
+d. 500 feet RA.
+m: c
+71. VNAV is terminated by:
+a. selecting a different pitch mode.
+b. capturing G/S.
+c. reaching the end of an LNAV route.
+d. All of the answers are correct.
+m: d
+72. Level change climbs and descents while using the autoflight system are made at the airspeed displayed on:
+a. the CDU.
+b. the MCP.
+c. the A/T computer.
+d. None of the answers are correct.
+m: b
+73. With VNAV engaged, the AFDS pitch and A/T modes are commanded by the:
+a. MCP.
+b. FMC.
+c. FCC.
+d. GPWS.
+m: b
+74. If the pilot overrides the autopilot with control column force pitch input, which of the following occurs immediately?
+a. The autopilot engages in LNAV.
+b. LNAV disengages.
+c. The autopilot changes to CWS P.
+d. LEVEL CHANGE annunciates on the FMA.
+m: c
+75. Which A/T modes permit manual thrust changes without A/T interference?
+a. GA and ARM.
+b. N1 and ARM.
+c. THR HLD and ARM.
+d. Only THR HLD.
+m: c
+76. Minimum speed reversion is not available when:
+a. the A/T is OFF and the AFDS is in ALT HOLD.
+b. the A/T is ON and after G/S capture.
+c. AFDS is in V/S mode.
+d. All of the answers are correct.
+m: a
+77. The use of aileron trim with the autopilot engaged is:
+a. encouraged.
+b. limited to 400 feet AGL.
+c. limited to 25 knot headwind.
+d. prohibited.
+m: d
+78. LNAV automatically disconnects when:
+a. the HDG SEL mode is engaged.
+b. upon VOR or localizer capture.
+c. reaching a route discontinuity.
+d. All of the answers are correct.
+m: d
+## Communications
+79. Which statement is true concerning the Cockpit Voice Recorder?
+a. Only one channel records flight deck area conversations using the area microphone.
+b. Recordings older than 60 minutes are automatically erased.
+c. The Cockpit Voice Recorder uses two independent channels to record flight deck audio for 1 hour.
+d. Other channels are used for Audio Control Panel (headset) audio and transmissions for the observers only.
+m: a
+80. The Audio Control Panel (ACP) push-to-talk switch:
+a. has an I/C (Intercom) position. This position keys the oxygen mask or boom microphones for transmission via the transmitter selector.
+b. has an R/T position. This position keys the oxygen mask or boom microphone for transmission as selected by the transmitter selector.
+c. has an I/C position. This position keys the oxygen mask or boom microphone for direct transmission over the flight interphone utilizing the transmitter selector.
+d. has two positions for Intercom and Radio-Telephone.
+m: b
+81. In the degraded mode, the audio system cannot access the passenger address system through the audio control panel. What are combinations for transmission and reception at the degraded station?
+a. Captain/VHF-1, F.O./VHF-2, Observer/VHF-2.
+b. Captain/VHF-2, F.O./VHF-1, Observer/VHF-1.
+c. Captain/VHF-1, F.O./VHF-1, Observer/VHF-1.
+d. Captain/VHF-1, F.O./VHF-2, Observer/VHF-1.
+m: d
+82. The Flight Deck CALL light illuminated blue:
+a. simultaneously with a single low-tone chime.
+b. indicates that the flight deck is being called by flight attendants or ground crew.
+c. the location of the call originator is the nosewheel or attendant station.
+d. all are correct.
+m: b
+83. Altitude alert, Ground Proximity Warning System (GPWS), and windshear are:
+a. integral components of the Flight Mode Alerting System.
+b. audible through the audio control panel in the degraded mode.
+c. not heard (audio warnings) on an audio system operating in the degraded mode
+d. All of the answers are correct.
+m: c
+## Electrical
+84. TF If the BUS TRANS switch is in the AUTO position and the source powering the transfer bus is disconnected or fails, the source powering the opposite transfer bus automatically picks up the unpowered transferred bus through the BTBs.
+85. AC Transfer busses:
+a. supply power to the 110V AC main busses.
+b. can not be powered by both external power and APU power at the same time.
+c. can be paralleling sources of power.
+d. whenever external power is powering both transfer busses and the engine generator power is applied to its onside transfer bus, external power continues to supply power to the remaining transfer bus.
+m: d
+86. In flight, one engine-driven generator drops offline and the BUS TRANSFER switch is in the AUTO position, what indications will the pilot see on the failed side?
+a. A TRANSFER BUS OFF light and a GEN OFF BUS light illuminate.
+b. SOURCE OFF and GEN OFF BUS are illuminated and the TRANSFER BUS OFF light remains extinguished.
+c. Illumination of the fuel pump, probe heat, and hydraulic pump lights.
+d. SOURCE OFF and GEN OFF BUS are illuminated and the TRANSFER BUS OFF light illuminates.
+m: b
+87. Under which of the following conditions will the Cross Bus Tie Relay automatically open isolating DC bus 1 from DC bus 2?
+a. An engine-driven generator drops offline.
+b. The bus transfer switch is positioned to OFF.
+c. At localizer capture, during a flight director or autopilot ILS approach.
+d. Inflight if an amber TR unit light illuminates
+m: b
+88. With the STANDBY POWER switch in the AUTO position, the loss of all normal AC electrical power causes the battery to power the standby loads:
+a. only in flight.
+b. only on the ground.
+c. both in the air and on the ground.
+d. None of the answers are correct.
+m: c
+89. TF AC amperage can be observed on the AC ammeter for the source selected by the AC meters selector.
+90. Illumination of the amber BAT DISCHARGE light indicates:
+a. The battery is being overcharged.
+b. excessive battery discharge is detected with the battery switch on.
+c. battery discharge when the DC meter is in the BAT position with the battery switch ON.
+d. that the battery bus is not being powered.
+m: b
+91. In flight, an amber TR UNIT light illuminates if:
+a. any TR unit fails.
+b. The cross bus tie relay opens.
+c. TR1 or TR2 and TR3 fails.
+d. TR1 and TR3 fails.
+m: c
+92. On the ground, an amber ELEC light will illuminate if:
+a. a fault exists in the AC or standby power system.
+b. the DC system or standby system equipment has failed.
+c. a fault exists in the AC, DC or the standby power system.
+d. a fault exists in the AC power system only.
+m: b
+93. Illumination of the amber Generator Drive (DRIVE) light indicates low oil pressure caused by which of the following?
+a. IDG failure.
+b. IDG disconnected through generator drive DISCONNECT switch.
+c. IDG automatic disconnect due to high oil temperature.
+d. All of the answers are correct.
+m: d
+94. Illumination of the blue GRD POWER AVAILABLE light indicates:
+a. external ground power is connected and meets airplane power quality standards.
+b. external ground power is connected; however, no airplane power quality is assured.
+c. external ground power is connected and the AC GRD SERVICE BUS 1 is automatically powered.
+d. external ground power is connected and both AC GROUND SERVICE BUSSES are automatically powered.
+m: a
+95. The SOURCE OFF light will illuminate when:
+a. no source has been manually selected to power the related transfer bus.
+b. the manually selected source has been disconnected.
+c. both transfer busses are being powered if a source has been selected to power the opposite transfer bus.
+d. All of the answers are correct.
+m: d
+96. Illumination of the GEN OFF BUS light indicates:
+a. the related main bus is not powered.
+b. the related transfer bus is not powered.
+c. the IDG is not supplying power to the related transfer bus.
+d. the APU is running and not powering a bus.
+m: c
+97. The APU generator can meet the following conditions:
+a. The APU bleed load maximum altitude is 17,000'.
+b. The APU bleed and electrical load maximum altitude is 10,000'.
+c. The APU electrical load maximum altitude is 41,000'.
+d. All of the answers are correct.
+m: d
+98. Illumination of the amber STANDBY POWER OFF light indicates one or more of the following busses are unpowered:
+a. the AC standby bus.
+b. the DC standby bus.
+c. the battery bus.
+d. All of the answers are correct.
+m: d
+99. Both AC transfer busses can be powered simultaneously by:
+a. a single IDG on the ground or in flight.
+b. the APU generator while on the ground or in flight.
+c. the APU or external power.
+d. All answers are correct.
+m: d
+100. When takeoffs are made with the APU powering both transfer busses:
+a. one transfer bus will disconnect automatically after lift-off.
+b. if the APU is either shut down or fails, the engine generators are automatically connected to their related transfer busses.
+c. the generators will NOT automatically come on line if the APU is either shut down or fails.
+d. both transfer busses will automatically disconnect after lift-off.
+m: b
+101. On the ground, with the BATTERY switch OFF and the STANDBY POWER switch in AUTO, the battery bus is:
+a. not powered.
+b. powered by TR #3.
+c. powered by the Hot Battery Bus.
+d. powered by the Battery.
+m: a

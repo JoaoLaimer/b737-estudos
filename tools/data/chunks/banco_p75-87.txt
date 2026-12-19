@@ -1,0 +1,304 @@
+@page 75
+406. What is the correct sequence of events for the Engine Overheat condition?
+a. THRUST LEVER.....CLOSE, AUTOTHROTTLE (if engaged)......DISENGAGE, If the ENG OVERHEAT light remains illuminated: Accomplish the ENGINE FIRE, SEVERED DAMAGE OR SEPARATION checklist.
+b. If the ENG OVERHEAT light remains illuminated: Accomplish the ENGINE FIRE, SEVERED DAMAGE OR SEPARATION checklist, THRUST LEVER.....CLOSE, AUTOTHROTTLE (if engaged)......DISENGAGE
+c. AUTOTHROTTLE (if engaged)......DISENGAGE, If the ENG OVERHEAT light remains illuminated: Accomplish the ENGINE FIRE, SEVERED DAMAGE OR SEPARATION checklist. THRUST LEVER.....CLOSE.
+d. If the ENG OVERHEAT light remains illuminated: Accomplish the ENGINE FIRE, SEVERED DAMAGE OR SEPARATION checklist, AUTOTHROTTLE (if engaged)......DISENGAGE, THRUST LEVER.....CLOSE.
+407. The below glideslope deviation alert may be cancelled or inhibited for:
+a. localizer or backcourse approach.
+b. circling approach from an ILS.
+c. when conditions require a deliberate approach below glideslope.
+d. all of the answers are correct.
+408. Give the correct sequence of events for Traffice Avoidance:
+a. Disengage A/P and A/T, Advance Thrust levers for max thrust and call for flaps 15, Smoothly adjust pitch to satisfy the RA command.
+b. Advance Thrust levers for max thrust and call for flaps 15, Disengage A/P and A/T, Smoothly adjust pitch to satisfy the RA command.
+c. Smoothly adjust pitch to satisfy the RA command, Disengage A/P and A/T, Advance Thrust levers for max thrust and call for flaps 15.
+d. Smoothly adjust pitch to satisfy the RA command, Advance Thrust levers for max thrust and call for flaps 15, Disengage A/P and A/T.
+@page 76
+## Performance and Flight Planning
+ctx: For the following performance questions, use the performance page QRH extracts found at the end of the test booklet. These performance tables must not be used for any other purpose, since they do not accurately represent any specific aircraft. THEY ARE FOR TRAINING PURPOSES ONLY.
+409. Which of the QRH takeoff speeds must be adjusted when the takeoff is made with anti-skid inoperative?
+a. V1, VR, V2
+b. V1, VR
+c. V1, VMBE
+d. V1
+410. Which of the normal QRH/FMC takeoff speeds may be used if stopway was used to increase the takeoff weight?
+a. None
+b. V1
+c. VR and V2
+d. V1, VR, V2
+411. Choose the list which contains AFM restrictions on the use of Assumed Temperature Reduced Thrust?
+a. Antiskid inoperative, Contaminated runway, Maximum thrust reduction - 25%
+b. Antiskid inoperative, Tailwind takeoff, Maximum thrust reduction - 25%
+c. Antiskid inoperative, Contaminated runway, Maximum thrust reduction - 15%
+d. Antiskid inoperative, Contaminated runway, Maximum thrust reduction - 5%
+412. Choose the correct statement:
+a. In landing planning, airplanes must be able to stop within 60% of the available runway.
+b. The quick turnaround limit ensures sufficient brake energy capability in the next takeoff.
+c. The brake cooling schedule can be used for landing only.
+d. The minimum landing climb gradient of 3.2% is based on one engine inoperative.
+@page 77
+413. Select the best definition of V1(MCG) speed.
+a. The V1 speed associated with the maximum aerodynamic control speed on the ground.
+b. The V1 speed associated with the minimum aerodynamic control speed on the ground.
+c. The speed by which you must have made the decision to stop the airplane.
+d. The speed by which you must have made the decision to continue the takeoff.
+414. Select the best definition of V1 speed.
+a. The minimum speed where the rudder is effective for steering the airplane.
+b. The maximum speed where an action must occur to stop the airplane on the runway.
+c. The maximum speed at which the takeoff can be continued following recognition of an engine failure.
+d. The speed at which the pilot starts the decision process for the go-stop decision.
+415. Select the best definition of V2 speed.
+a. The normal all engine initial climb speed. Minimum V2 must be equal to or greater than 1.1 times the 1-g stall speed and 1.1 times VMCA
+b. The normal all engine initial climb speed. Minimum V2 must be equal to or greater than 1.13 times the 1-g stall speed and 1.1 times VMCA.
+c. The normal engine inoperative initial climb speed. Minimum V2 must be equal to or greater than 1.1 times the 1-g stall speed and 1.13 times VMCA
+d. The normal engine inoperative initial climb speed. Minimum V2 must be equal to or greater than 1.13 times the 1-g stall speed and 1.1 times VMCA
+416. Select the best definition of VMBE speed.
+a. The lowest speed which can be used as the decision speed for the airplane
+b. The minimum speed that the wheel brakes have demonstrated the ability to absorb the energy required to stop the airplane for the takeoff conditions
+c. The maximum speed that the wheel brakes have demonstrated the ability to absorb the energy required to stop the airplane for the takeoff conditions
+d. The V1 speed associated with the maximum aerodynamic control speed on the ground.
+@page 78
+417. If the takeoff weight is limited by the climb limited weight which is less than the field length limited weight and the decision to abort the takeoff occurs two seconds after V1 speed has been reached:
+a. The airplane will easily stop on the runway since weight is less than the field length limited weight.
+b. The airplane cannot stop on the runway.
+c. The airplane may not be capable of stopping on the runway since stop initiated after V1.
+d. The airplane will easily stop on the runway since the weight is less than the field length limited weight and the thrust reverser is not considered in the calculation of the dry field length limited weight
+418. When using the Assumed Temperature method of reduced thrust the takeoff speeds are determined at which temperature?
+a. V1, VR, V2 at the outside air temperature, V1(MCG) at the assumed temperature.
+b. V1, VR, V2 at the assumed temperature, V1(MCG) at the outside air temperature.
+c. V1, VR, V2 at the outside air temperature, V1(MCG) at the outside air temperature.
+d. V1, VR, V2 at the assumed temperature, V1(MCG) at the assumed temperature.
+419. Choose the correct statement:
+a. Assumed temperature reduced thrust is allowed with anti-skid inoperative.
+b. Derate is allowed on contaminated runways.
+c. Using derate will always yield lower MTOW capability on contaminated runways than a full rate takeoff.
+d. Assumed temperature is allowed on slippery and contaminated runways.
+420. Which is a restriction on VR with respect to VMCA?
+a. VR is equal to or greater than 1.05 VMCG
+b. VR is equal to or greater than 1.05 VMCA
+c. VR is equal to or greater than 1.5 VMCA
+d. VR is equal to or greater than 1.5 VMCG
+421. During segment 3 of a takeoff climb profile, the minimum engine-out climb required capability for a two engine airplane above 400 feet is gradient of:
+a. equal to or greater than 2.4%
+b. equal to or greater than 1.2%
+c. positive rate
+d. none of the above
+@page 79
+422. Flying ECON speed will result in:
+a. Maximum trip fuel
+b. Minimum trip time
+c. Minimum trip cost
+d. Maximum payload
+423. Choose the best description of the performance technique called improved climb.
+a. The practice of reducing the takeoff weight to meet the takeoff climb limit requirements.
+b. The scheduling of a takeoff speed greater than the normal QRH/FMC V2 in order to takeoff at a weight greater than the normal climb limit weight.
+c. The practice of over boosting the engines to obtain more climb capability
+d. The practice of adjusting the center of gravity in order to improve the climb capability of the airplane.
+424. Operational limitation for runway slope is:
+a. +/- 4%
+b. +/- 3%
+c. + 2%
+d. +/- 2%
+425. Which statement is not true regarding the use of clearway?
+a. Maximum clearway adjustments are provided for guidance when more precise data is unavailable.
+b. Use of clearway is not allowed on wet runways.
+c. Takeoff speed adjustments are to be applied when using takeoff weights are based on the use of clearway.
+d. Use of clearway is allowed on wet runways.
+426. Regarding Flap Maneuver speeds; during flap retraction / extension, movement of the flap to the next position should be initiated when within ____ knots of the recommended speed for that position.
+a. 20
+b. 10
+c. 30
+d. 40
+427. For takeoffs on contaminated runways, which of the following is not true?
+a. The entire runway is assumed to be completely covered by a contaminant of uniform thickness and density.
+b. Takeoffs in slush depths greater than 13mm or .5 inches are not recommended.
+c. The use of assumed temperature for reduced thrust is not allowed.
+d. All the answers are correct.
+@page 80
+428. Regulations permit the use of up to ___% takeoff thrust reduction for operation with assumed temperature reduced thrust.
+a. 20
+b. 25
+c. 30
+d. 15
+429. Which of the QRH takeoff speeds must be adjusted when the takeoff is made with anti-skid inoperative?
+a. V1, VR, V2
+b. V1, VR
+c. V1, VMBE
+d. V1
+430. Flying ECON speed will result in:
+a. Minimum trip fuel
+b. Minimum trip time
+c. Minimum trip cost
+d. Maximum payload
+431. Choose the best description of the performance technique called improved climb.
+a. The practice of reducing the takeoff weight to meet the takeoff climb limit requirements.
+b. The scheduling of a V2 speed greater than the normal QRH/FMC V2 in order to takeoff at a weight greater than the normal climb limit weight.
+c. The practice of over boosting the engines to obtain more climb capability
+d. The practice of adjusting the center of gravity in order to improve the climb capability of the airplane.
+432. Which of the normal QRH/FMC takeoff speeds may be used if stopway was used to increase the takeoff weight?
+a. None
+b. V1
+c. VR and V2
+d. V1, VR, V2
+433. Choose the list which contains AFM restrictions on the use of Assumed Temperature Reduced Thrust?
+a. Antiskid inoperative, Contaminated runway, Maximum thrust reduction - 25%
+b. Antiskid inoperative, Tailwind takeoff, Maximum thrust reduction - 25%
+c. Antiskid inoperative, Contaminated runway, Maximum thrust reduction - 15%
+d. Antiskid inoperative, Contaminated runway, Maximum thrust reduction - 5%
+@page 81
+434. Operational limitation for runway slope is:
+a. +/- 4%
+b. +/- 3%
+c. + 2%
+d. +/- 2%
+435. Choose the correct statement:
+a. In landing planning, airplanes must be able to stop within 60% of the available runway.
+b. The quick turnaround limit ensures sufficient brake energy capability in the next takeoff.
+c. The brake cooling schedule can be used for landing only.
+d. The minimum landing climb gradient of 3.2% is based on one engine inoperative.
+436. Choose the correct statement:
+a. Assumed temperature reduced thrust is allowed with anti-skid inoperative.
+b. Derate is allowed on contaminated runways.
+c. Using derate will always yield lower MTOW capability on contaminated runways.
+d. Assumed temperature is allowed on slippery and contaminated runways.
+437. Select the best definition of VMBE speed.
+a. The lowest speed which can be used as the decision speed for the airplane
+b. The minimum speed that the wheel brakes have demonstrated the ability to absorb the energy required to stop the airplane for the takeoff conditions
+c. The maximum speed that the wheel brakes have demonstrated the ability to absorb the energy required to stop the airplane for the takeoff conditions
+d. The V1 speed associated with the maximum aerodynamic control speed on the ground.
+438. Given the listed information, what is the anti-skid inoperative limit weight?
+ctx: Climb limit weight - 75,000 kg (165,750 lbs); Field length limit weight - 80,000 kg (176,800 lbs); Obstacle limit weight - 78,000 kg (172,380 lbs); Tire speed limit weight - 86,000+ (190,060 lbs +); Structural weight - 81,000 kg (179,010 lbs); Brake energy not limiting; Weight reduction due to anti-skid inoperative = 3900 kg (8,619 lbs)
+a. 71,100 kg (156,910 lbs)
+b. 76,100 kg (168,181 lbs)
+c. 74,100 kg (163,761 lbs)
+d. 77,100 kg (170,391 lbs)
+@page 82
+439. Find V speeds for Takeoff: (refer to PI.10.1 & PI.20.1 TBC QRH)
+ctx: Conditions: CFM-56-7B-24K engines; Max Thrust; Gross Weight = 120,000 lbs (54,300 kg); Flaps 5; Dry Runway
+a. V1=116, Vr = 120, V2 = 129
+b. V1=116, Vr = 117, V2 = 127
+c. V1=120, Vr = 121, V2 = 133
+d. V1=110, Vr = 112, V2 = 120
+440. Find Vref: (refer to PI.10.4 & PI.20.6 TBC QRH)
+ctx: Conditions: CFM-56-7B-24K engines; Gross Weight = 110,000 lbs (49.8 kg); Flaps 30; Dry Runway
+a. 121
+b. 123
+c. 125
+d. 127
+441. Find N1: (refer to PI.20.11 TBC QRH)
+ctx: Conditions: CFM-56-7GB-24K engines; OAT 50°C; Pressure Altitude = 1000 ft.; Anti-ice ON
+a. 93.8
+b. 93.0
+c. 94.6
+d. 92.7
+@page 83
+442. Find Landing Distance: (refer to PI.22.2 & PI.22.5 TBC QRH)
+ctx: Conditions: CFM-56-7GB-24K engines; Braking Action = Poor; Pressure Altitude = 18 ft.; Wind = Calm; Slope = Zero; Gross Weight = 120,000 lbs (54.3kg); Hydraulic system A inoperative; Flaps 40
+a. 6910
+b. 4040
+c. 6710
+d. 3990
+443. Find: Driftdown speed, Level off altitude, Gross Weight at level off (refer to PI.13.6 & PI.23.6 TBC QRH)
+ctx: Conditions: CFM-56-7GB-24K engines; Gross Weight = 120,000 lbs (54.3kg); ISA + 15
+a. 218 kts, 27,600 ft MSL, 115,000 lbs.(52.0 kgs)
+b. 215 kts, 27,800 ft MSL, 117,000 lbs.(53.0 kgs)
+c. 214 kts, 28,800 ft MSL, 117,000 lbs.(53.0 kgs)
+d. 218 kts, 28,500 ft MSL, 115,000 lbs.(52.0 kgs)
+444. Find: Brake cooling time (minutes) (refer to PI.12.6 &12.7, 22.6 & 22.7 TBC QRH)
+ctx: Conditions: CFM-56-7GB-24K engines; Gross Weight = 120,000 lbs (54.3kg); Oat = 20°C; Reject Speed = 100 kts.; Sea Level; taxi distance = 1 mile
+a. 10 minutes
+b. 0 minutes
+c. 20 minutes
+d. Fuse plug melt zone - clear runway, do not set parking brake and do not approach gear or attempt to taxi for one hour.
+@page 84
+@page 85
+## Warning Systems
+445. The PSEU system on the ground monitors which of the following?
+a. Takeoff/landing configuration warnings.
+b. Landing gear.
+c. Air/ground sensing.
+d. All of the answers are correct.
+446. Which of the following will cause activation of the takeoff configuration warning horn?
+a. Leading edge flaps in the extend position and trailing edge flaps at flaps 5.
+b. Leading edge flaps in the full extend position and trailing edge flaps at flaps 15.
+c. Spoilers not down with the speed brake lever in the DOWN position.
+d. SPEED BRAKE lever in the DOWN position.
+447. The red landing gear indication lights are illuminated under which of the following conditions?
+a. Landing gear is not in disagreement with LANDING GEAR lever position (not in transit or unsafe).
+b. Landing gear is not down and locked (with either or both forward thrust levers retarded to idle, and below 800 feel AGL).
+c. Landing gear is up and locked with the LANDING GEAR lever UP or OFF.
+d. Landing gear is down and locked.
+448. While in flight and performing the LANDING checklist the PSEU light illuminates on recall. This indicates:
+a. a normal condition.
+b. a fault is detected in the landing gear locking system or the air/ground sensing system.
+c. the landing gear configuration warning horn will sound upon landing.
+d. a problem exists in the PSEU light, because this light should be inhibited in flight.
+449. The mach/airspeed warning system test is:
+a. inhibited in flight.
+b. inhibited until IRS alignment.
+c. inhibited until the clacker sounds between 50 and 300 feet.
+d. inhibited while airborne.
+450. The stall management yaw damper (SMYD) computers determine when the stall warning is required based on which of the following?
+a. Anti-ice controls.
+b. ADIRU outputs.
+c. FMC outputs.
+d. All of the answers are correct.
+@page 86
+451. How can you silence the Mach/airspeed warning in flight?
+a. Reduce the airplane speed to below Vmo/Mmo.
+b. Press the Mach/airspeed warning cutout switch.
+c. All of the answers are correct.
+d. Press the Mach/airspeed override switch.
+452. On an ILS approach 1.3 dots below glide slope, a BELOW G/S alert occurs. To cancel or inhibit the below glide slope alert:
+a. correct the flight path back to the localizer..
+b. Push either pilot's BELOW G/S P-EXTINGUISH light while in the alerting area.
+c. Push the BELOW G/S inhibit light when below 1,000 feet RA.
+d. Turn the volume control off.
+453. The Ground Proximity Warning System Test Switch is:
+a. inhibited in flight.
+b. active between 50 and 200 feet RA.
+c. momentary active on ground, with terrain display test pattern exhibited on the PFD.
+d. active (push) on ground for 60 seconds.
+454. An intermittent takeoff configuration warning horn sounds if:
+a. stabilizer trim is not set in the takeoff range.
+b. the leading edge devices not configured for takeoff.
+c. the SPEED BRAKE lever is not in the DOWN position.
+d. All of the answers are correct.
+455. T F The GPWS does not guarantee terrain clearance.
+456. The Ground Proximity Warning System provides alerts for all of the following except:
+a. excessive rate of descent.
+b. unsafe terrain clearance when not in the landing configuration.
+c. terrain clearance is guaranteed with a ground proximity alert.
+d. excessive deviation, below an ILS glide slope.
+457. When deviating by 300 feet from the selected altitude, a momentary tone sounds and the current altitude box turns amber and begins to flash and continues until:
+a. the altitude deviation becomes less than 200 feet.
+b. a new altitude is selected.
+c. the altitude deviation becomes more than 1,000 feet.
+d. All of the answers are correct.
+@page 87
+458. The PSEU light is inhibited :
+a. in flight.
+b. when the thrust levers are advanced toward takeoff power.
+c. for 30 seconds after landing.
+d. all the answers are correct
+459. The GPWS provides alerts based on Radio Altitude and combinations of Barometric Altitude, Airspeed, Glideslope Deviation and Airplane Configuration during:
+a. Normal descent rate.
+b. altitude loss after level off.
+c. unsafe terrain clearance when in the landing configuration.
+d. excessive terrain closure rate.
+460. The Stall Management Yaw Damper (SMYD) computers provide outputs for all stall warning to include:
+a. DEU's
+b. Pitch Indicators
+c. Altimeters
+d. GPWS windshear Detection / Alert.
+461. The landing gear configuration warning horn is activated by forward thrust lever and flap position:
+a. flaps up through 10 - altitude below 800 feet RA, landing gear warning horn can be silenced (reset) with the landing gear warning horn cutout switch.
+b. flaps 15 through 25 - landing gear warning horn can be silenced with the landing gear warning horn cutout switch.
+c. flaps 25 - landing hear warning horn can be silenced with the landing gear warning horn cutout switch.
+d. flaps 40 - forward thrust lever position is 90% N1, landing gear warning horn cannot be silenced with the landing gear warning horn cutout switch.
+462. The Ice Detector (option) will illuminate upon pushing the master caution recall system, directing you to look to what panel?
+a. Air Conditioning
+b. Anti-ice
+c. Overhead
+d. Eng

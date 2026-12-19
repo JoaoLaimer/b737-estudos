@@ -1,0 +1,470 @@
+@page 20
+102. The GRD PWR switch when momentarily moved to the ON position and ground power is available:
+a. removes previously connected power from DC transfer buses.
+b. connects ground power to AC Main busses if power quality is correct.
+c. disconnects ground power from AC transfer busses.
+d. connects ground power to AC transfer busses if power quality is correct.
+m: d
+103. One basic principle of operation for the 737 electrical system is:
+a. All generator bus sources can be automatically connected by the Standby Power System.
+b. There is no paralleling of the AC sources of power.
+c. There is no paralleling of any power source.
+d. An AC power source may be used in parallel with a DC power source.
+m: b
+104. With the BUS TRANSFER switch in AUTO, the cross bus tie relay automatically opens under which of the following conditions?
+a. At localizer capture.
+b. At glide slope capture during a flight director or autopilot ILS approach.
+c. When TR1 and TR2 fail.
+d. When AC volts meter reaches 26 volts (plus or minus 4 volts).
+m: b
+105. When the STANDBY POWER switch is OFF:
+a. the STANDBY PWR OFF light will be illuminated.
+b. the AC standby bus, static inverter, and DC standby bus are powered.
+c. the AC standby bus is powered by the battery through static inverter.
+d. the static inverter provides 28 volt DC power to Transfer Bus No. 1.
+m: a
+106. The 115 volt AC Standby Bus is powered by:
+a. the 115 volt AC Transfer Bus No. 1 under normal conditions.
+b. any source if the AC source powering either transfer bus fails or is disconnected.
+c. the battery through the static inverter with a failure of both engine-driven and APU generators.
+d. All answers are correct.
+m: d
+107. The cross bus tie relay automatically opens at glide slope capture during a flight director or autopilot ILS approach to:
+a. prevent a single bus failure from affecting both navigation receivers and flight control computers.
+b. provide more power to the AC Standby Bus.
+c. ensure that the Standby DC bus is powered.
+d. isolate DC bus 1 from AC bus 2.
+m: a
+@page 21
+108. The engine integrated drive generators (IDGs):
+a. are three-phase, 115 volt, 400 cycle direct current.
+b. adjust varying generator speeds throughout normal range of operation.
+c. maintains a constant generator speed throughout the normal operating range of the engine.
+d. cannot be electro-mechanically disconnected.
+m: c
+109. DC busses powered from the battery following a loss of both generators are:
+a. switched hot battery bus.
+b. batterby bus and hot battery bus.
+c. DC standby bus.
+d. all the answers are correct.
+m: d
+110. With the standby power switch in the AUTO position, automatic switching from normal to alternate power source occurs if:
+a. either AC transfer bus / or the power source for DC bus 1 loses power.
+b. either AC transfer bus 2 or the power source for DC bus 2 loses power.
+c. loss of power to either AC main bus.
+d. failure fo TR1 or TR2 and TR3.
+m: a
+@page 22
+## Engines, APU
+111. If engine oil pressure is in the amber band with takeoff thrust set:
+a. No action is necessary.
+b. Continuously monitor oil temperature.
+c. Reduce thrust after takeoff to maintain acceptable oil temperature.
+d. DO NOT TAKEOFF.
+m: d
+112. What is the position of the engine BLEED air switches during the shutdown procedure?
+a. ON.
+b. AUTO.
+c. OFF.
+d. HIGH.
+113. What are the indications that the engine starter has disengaged?
+a. The fuel LOW PRESSURE lights extinguish at 56% N1.
+b. The ENGINE START switch returns to OFF at 56% N2, and the START VALVE OPEN alert extinguishes.
+c. The start switch returns to OFF at 36% N2.
+d. The ENGINE START switch rotates to FLT, N1 goes to 17-20% and N2 RPM stabilizes.
+m: b
+114. The amber DUAL BLEED light is illuminated after engine start. What should the pilot do?
+a. Limit engine thrust to idle while the light is illuminated.
+b. Place the APU BLEED AIR switch to OFF.
+c. Pull the engine fire handles.
+d. Limit engine thrust to idle and / or place the APU BLEED AIR switch to OFF.
+115. Which hydraulic system during normal operations powers the thrust reversers?
+a. System A.
+b. System B.
+c. System A for engine No.1 and system B for engine No. 2.
+d. The Standby system.
+m: c
+116. The thrust reverser may be deployed:
+a. During cruise when the thrust lever is at idle.
+b. When either radio altimeter senses less than 10 feet altitude.
+c. When the air/ground safety sensor is in the ground mode.
+d. When either radio altimeter senses less than 10 feet altitude or when the air/ground safety sensor is in the ground mode.
+@page 23
+117. Which APU annunciator light is not associated with an automatic shutdown of the APU?
+a. LOW OIL PRESSURE.
+b. MAINT.
+c. FAULT.
+d. OVERSPEED
+m: b
+118. An APU shutdown in flight occurs:
+a. Automatically by moving the battery switch to OFF
+b. Only by an exceedance.
+c. With a LOW FUEL alert in the No. 1 tank.
+d. When the MAINT annunciator light illuminates.
+m: a
+119. The APU may be used as an electrical and bleed air source simultaneously up to:
+a. 10,000 feet.
+b. 17,000 feet.
+c. 25,000 feet.
+d. 30,000 feet
+120. Engine EEC abnormal start protection:
+a. requires that hydraulic system B must be pressurized prior to start.
+b. there is no abnormal start protection.
+c. is provided for EGT protection on the ground only.
+d. is provided for EGT protection both in flight and on the ground.
+121. If the upper DU fails:
+a. engine indications automatically shift to lower DU.
+b. display of all engine indications are lost.
+c. engine indications automatically shift to either inboard DU.
+d. N1 and N2 indications are not displayed, manually select either inboard DU.
+m: a
+122. When the EEC is not powered the following indications are displayed directly from the engine sensors:
+a. fuel flow and oil pressure.
+b. oil temperature and engine vibration.
+c. N1, N2, oil quantity and engine vibration.
+d. oil temperature, pressure, and quantity indications.
+@page 24
+129. Regarding the APU, both transfer busses can be powered:
+a. on the ground only.
+b. inflight only.
+c. on the ground or inflight.
+d. none of the answers are correct, only one transfer buss at a time can be powered.
+130. The APU supplies bleed air for both air conditioning packs:
+a. on the ground only.
+b. in the air only.
+c. on the ground and in the air.
+d. The APU should never be used as a bleed air source for both air conditioning packs.
+m: a
+131. APU cooling air:
+a. enters through the air inlet door.
+b. enters through the ram air doors.
+c. enters through a cooling air inlet above the APU exhaust outlet.
+d. is supplied by the air conditioning packs.
+m: c
+132. Electrical power to start the APU comes from:
+a. DC ground power receptacle.
+b. either AC transfer bus.
+c. number 1 galley Bus.
+d. number 1 transfer bus, or airplane battery(ies).
+133. TF With AC power available, the starter generator uses AC power to start the APU. Without AC power available, the starter generator uses battery power to start the APU.
+134. The APU start cycle may take as long as:
+a. 90 seconds.
+b. 120 seconds.
+c. 135 seconds.
+d. 60 seconds.
+m: b
+135. The APU electronic control unit (ECU) provides automatic:
+a. shutdown protection for overspeed conditions, low oil pressure, and high oil temperature.
+b. shutdown protection for APU fire, fuel control unit failure, and EGT exceedance.
+c. automatic control of APU speed through the electronic fuel unit.
+d. All of the answers are correct.
+m: d
+@page 25
+136. If the APU is the only source of electrical power:
+a. in flight, the galley busses are automatically shed.
+b. in flight, the APU attempts to carry the full electrical load.
+c. on the ground, the galley busses are automatically shed.
+d. on the ground, the main busses are shed first if an overload condition is sensed.
+m: a
+137. If a wet start is detected, the EEC turns off the ignition and shuts off fuel to the engine:
+a. 15 seconds after the start valve opens during ground starts.
+b. 15 seconds after the start lever is moved to IDLE during ground starts.
+c. 10 seconds on the ground or 30 seconds in flight after the start lever is moved to IDLE.
+d. there is no wet start protection.
+m: b
+138. Regarding the APU, moving the battery switch to OFF:
+a. Automatically shuts down the APU because of power loss to the electric control unit.
+b. Does not affect the APU, it has it's own power source.
+c. Shuts down the APU after 2 minutes.
+d. Shuts down the APU after a delay of 3 minutes.
+m: a
+139. Moving the APU switch to OFF:
+a. trips the APU generator.
+b. closes the APU bleed air valve.
+c. extinguishes the APU GEN OFF BUS light.
+d. all the answers are correct.
+m: d
+140. Starter cutout speed is:
+a. 25% N2.
+b. 46% N2.
+c. Approximately 50% N1.
+d. Approximately 56% N2.
+m: d
+@page 26
+## Fire Protection
+141. Pulling the engine fire warning switch up:
+a. closes both the engine fuel shutoff valve and the spar fuel shutoff valve.
+b. deactivates related engine driven hydraulic pump LOW PRESS light.
+c. closes the hydraulic fluid shutoff valve and disables the thrust reverser for the related engine.
+d. all the answers are correct.
+m: d
+142. Some of the indications for an engine fire are the MASTER CAUTION lights, the ENG OVERHEAT light, the Master FIRE WARN light, and the red fire switch light illuminate. What are the other indications?
+a. The fire warning bell sounds.
+b. The red FIRE switch light illuminates.
+c. The OVHT/DET system annunciator light illuminates.
+d. All of the answers are correct.
+m: d
+143. Fire extinguishers provide a means of extinguishing:
+a. Engine, APU, Wheel Well and lavatory fires.
+b. APU, Wheel Well and Cargo Compartment fires.
+c. Engine and APU fires only.
+d. Engine, APU, Lavatories and Cargo Compartment fires.
+m: d
+144. Illumination of the APU DET INOP light indicates:
+a. caution when starting the APU.
+b. APU will fail to start.
+c. no fire protection, do not start the APU.
+d. APU is not installed.
+145. Placing the TEST switch in the FAULT/INOP position tests:
+a. the engine overheat detectors.
+b. the fault detection circuits for both engines and the APU.
+c. the APU DET INOP light, FAULT light and APU BOTTLE DISCHARGE light.
+d. the APU DET INOP light and engine overheat detectors.
+m: b
+146. Engine fire detection requires:
+a. both detection loops must sense a fire or overheat condition.
+b. one detection loop is not sufficient for detection.
+c. all three loops are needed for detection.
+d. none of the answers are correct.
+m: a
+@page 27
+147. Pulling up the APU fire warning switch:
+a. closes the APU air inlet doors.
+b. trips the generator control relay and generator circuit breaker, arms the associated extinguisher and closes the bleed air valve.
+c. closes the fuel shutoff valve and the APU inlet door, and allows the APU FIRE WARNING switch to be rotated.
+d. all the answers are correct.
+m: d
+148. The power source for engine fire extinguishing is:
+a. Transfer Bus 1.
+b. the switched battery bus.
+c. the hot battery bus.
+d. None of the above are correct.
+m: c
+149. Prior to performing the Fire / Overheat warning test with the APU operating:
+a. ground personnel should be notified.
+b. have a hand held fire extinguisher ready.
+c. "B" system hydraulic pressure is required.
+d. battery switch is not required to be ON.
+m: a
+150. The illumination of the Engine / Overheat Detector Fault light:
+a. will cause illumination of the Master Caution Light.
+b. will trip the generator field circuit breaker.
+c. indicates that that both loops on an engine have failed.
+d. there is a fire in one of the engines.
+m: c
+@page 28
+## Flight Controls
+151. Yaw damper inputs (main or standby) can be overridden:
+a. Only when the yaw damper switch is OFF.
+b. By trim inputs but not rudder pedal inputs.
+c. By rudder pedal inputs but not trim inputs.
+d. By either trim or rudder pedal inputs.
+m: d
+152. If wheel spinup is not detected on landing with the speed brake armed, the flight spoilers will deploy automatically:
+a. Only when the right main landing gear strut is compressed.
+b. When the air/ ground system senses the ground mode (when any strut compresses).
+c. When the ground spoilers deploy.
+d. Flight spoilers do not deploy on landing, only ground spoilers deploy.
+m: b
+153. The number of slats located on each wing is:
+a. 2.
+b. 3.
+c. 4.
+d. 6.
+m: c
+154. When the standby yaw damper is active, rudder movements:
+a. are indicated on the yaw damper indicator.
+b. are not indicated on the yaw damper indicator.
+c. are indicated on the standby yaw damper indicator.
+d. None of the answers are correct
+m: b
+155. With the loss of hydraulic system B, (system A operating normally) and after positioning the B FLT CONTROL switch to OFF or STBY RUDDER:
+a. Main yaw damper functions are available as long as hydraulic system A is providing normal pressure and the yaw damper switch is ON.
+b. Standby yaw damper functions are available as long as hydraulic system A is providing normal pressure and the yaw damper switch is ON.
+c. The YAW DAMPER switch disengages, the amber YAW DAMPER LIGHT illuminates and the YAW DAMPER switch cannot be reengaged.
+d. Standby yaw damper functions are available if the YAW DAMPER switch is reset to ON.
+m: c
+@page 29
+156. Conditions for speed trim operation include:
+a. The autopilot not engaged.
+b. Ten seconds after release of trim switches.
+c. Airspeed between 100 KIAS and Mach 0.50.
+d. All answers are correct.
+m: a
+157. Main electric trim authority, for the limit,737- 800, is:
+a. With flaps retracted 3.95 to 14.5 units.
+b. With flaps retracted 3.95 to 12.5 units.
+c. With flaps extended .20 to 16.9 units.
+d. With flaps extended .50 to 14.5 units.
+m: a
+158. Autopilot trim and stabilizer trim:
+a. use separate electric motors.
+b. use the same electric motor.
+c. use separate hydraulically driven systems.
+d. use the same hydraulically driven system.
+m: b
+159. In the event of a control column jam, an override mechanism allows:
+a. For lighter than normal forces to be used on the control column for takeoff or landing.
+b. The control columns to be physically separated.
+c. Either crew member to apply force against the jam to breakout the Captain's control column only.
+d. The elevator feel and centering unit to transfer proper aerodynamic forces to the control columns.
+m: b
+160. How many flight spoilers are located on the upper surface of each wing?
+a. Two.
+b. Three.
+c. Four.
+d. Six.
+m: c
+161. The trailing edge devices consist of: double slotted flaps inboard and outboard of each engine.
+a. double slotted flaps inboard and outboard of each engine.
+b. single slotted flaps inboard and outboard of each engine.
+c. Krueger flaps inboard of each engine.
+d. Krueger flaps inboard and outboard of each engine.
+m: a
+@page 30
+162. The flap load relief system is operational at:
+a. All flap settings.
+b. Flaps 15, 30, and 40.
+c. Flaps 30 and 40.
+d. Flaps 40 only.
+m: c
+163. The flap/ slat electronics unit (FSEU) provides:
+a. LE skew detection for slats 2 through 7 except during autoslat operation.
+b. TE asymmetry protection.
+c. Uncommanded motion protection for LE devices or TE flaps.
+d. All answers are correct.
+m: d
+164. The trailing edge flaps are at 15. The correct indication on the aft overhead panel for the leading edge devices is:
+a. All amber TRANSIT lights illuminated.
+b. All LE devices FULL EXT lights illuminated.
+c. All LE devices EXT lights illuminated.
+d. LE slats EXT lights and LE flaps FULL EXT lights illuminated.
+m: b
+165. During descent from altitude, you need to decrease your airspeed by using your speed brakes. What is the correct position for the SPEED BRAKE LEVER?
+a. ARMED.
+b. FLIGHT DETENT.
+c. UP.
+d. Any intermediate position.
+m: b
+166. What is the maximum flap extension altitude?
+a. 10,000 feet.
+b. 17,000 feet.
+c. 20,000 feet.
+d. 23,000 feet.
+m: c
+167. The ALTERNATE FLAPS master switch:
+a. Fully extends the LE devices electrically, and extends the TE flaps using standby hydraulic pressure.
+b. Closes the flight spoiler shutoff valve.
+c. Activates the standby hydraulic pump and pressurizes the standby rudder power control unit.
+d. Arms the ALTERNATE FLAPS position switch, activates the standby hydraulic pump, and closes the trailing edge flaps bypass valve.
+m: d
+@page 31
+168. The amber LE FLAPS TRANSIT light:
+a. Indicates all LE devices are fully extended.
+b. Indicates LE slats are fully extended.
+c. Is inhibited during autoslat operation in flight.
+d. Provides TE flaps asymmetry protection.
+m: c
+169. The autoslat system:
+a. Provides for slat deployment above Vmo/ Mmo.
+b. Drives the slats to the full extended position when the TE Flaps 1 through 5 are selected and the airplane approaches a stall.
+c. Is normally powered by hydraulic system A.
+d. Is normally powered by the Power Transfer Unit (PTU).
+m: b
+170. The Power Transfer Unit (PTU) provides an alternate source of power for the autoslat system if:
+a. A loss of hydraulic system A pressure is sensed.
+b. The hydraulic system A engine-driven pump is inoperative.
+c. The alternate flaps position switch is momentarily held down.
+d. Loss of pressure is sensed from the higher volume system B engine-driven pump.
+m: d
+171. In addition to hydraulic system A and B, the rudder can also be powered by the standby hydraulic system through the:
+a. System A standby rudder power control unit.
+b. System B standby rudder power control unit.
+c. Standby rudder power control unit.
+d. Main rudder power control unit.
+m: c
+172. Elevator system feel is provided by the elevator feel computer. This computer receives inputs of:
+a. Altitude and elevator position.
+b. Elevator balance tabs position.
+c. Only system A hydraulic pressure.
+d. Airspeed and stabilizer position.
+m: d
+173. The amber FEEL DIFF PRESS light illuminates when the:
+a. TE flaps are up or down and an excessive differential pressure exists in the elevator feel computer.
+b. Flaps are not up and a hydraulic pressure imbalance is detected or one of the elevator feel pitot systems fails.
+c. Flaps are up or down and a hydraulic pressure imbalance is detected or if one of the elevator pitot systems fails.
+d. There are no correct answers.
+m: a
+@page 32
+174. Select the correct statement:
+a. The primary flight controls are powered by hydraulic systems A and B, with backup from the standby hydraulic system for the rudder and manual reversion for the ailerons and elevator.
+b. Flight spoilers are used both for roll control, descent and deceleration.
+c. The trailing edge flaps can be both extended and retracted using the alternate flap drive system.
+d. All statements are correct.
+m: d
+175. Loss of hydraulic system B pressure:
+a. does not disengage the yaw damper switch.
+b. does disengage the yaw damper switch.
+c. does not disengage the yaw damper switch, but the yaw damper light illuminates.
+d. does disengage the yaw damper switch and the yaw damper light illuminates.
+m: a
+176. Main electric trim authority limit, for the, 737- 700, is:
+a. With flaps retracted 4.30 to 14.5 units.
+b. With flaps retracted 3.95 to 12.5 units.
+c. With flaps extended .20 to 16.9 units.
+d. With flaps extended .50 to 14.5 units.
+m: a
+177. Main electric trim authority limit, for the, 737- 600, is:
+a. With flaps retracted 4.10 to 14.5 units.
+b. With flaps retracted 3.95 to 12.5 units.
+c. With flaps extended .20 to 16.9 units.
+d. With flaps extended .50 to 14.5 units.
+178. When you place the ALTERNATE FLAPS position switch to the DOWN position:
+a. extends the LE devices to the intermediate position using standby hydraulic pressure and if held to the DOWN position, electrically extends the TE flaps until released.
+b. extends the LE devices to the intermediate position using standby hydraulic pressure and electrically extends the TE flaps after actuated momentarily.
+c. fully extends the LE devices using standby hydraulic pressure and if held to the DOWN position, electrically extends the TE flaps after actuated momentarily.
+d. fully extends the LE devices using standby hydraulic pressure and if held to the DOWN position, electrically extends the TE flaps until released.
+m: d
+179. The ALTERNATE FLAPS position switch is spring loaded to the OFF position:
+a. from the DOWN position and from the UP position.
+b. from the DOWN position only.
+c. from the UP position only.
+d. from neither, it is not spring loaded to either the UP or DOWN position.
+m: b
+@page 33
+180. If you lose the B system pressure, will the YAW DAMPER switch move to the OFF position?
+a. No. The switch stays in the on position until the B FLT CONTROL switch is placed to the STBY RUD.
+b. No. The switch never disengages, it is required for flight.
+c. Yes. The switch disengages immediately.
+d. No. The YAW DAMPER is powered from the A system pressure.
+m: a
+181. What is the function of the Yaw Damper?
+a. Prevents dutch roll.
+b. Dampens gusts.
+c. Helps coordinate turns.
+d. All of the answers are correct.
+m: d
+182. What causes the FEEL DIFF PRESS light to illuminate?
+a. Excessive differential pressure in the elevator feel computer.
+b. Failure of either hydraulic system (A or B).
+c. Failure of either elevator feel pitot system.
+d. All of the answers are correct.
+m: d
+183. The speed trim system improves flight characteristics during operations with:
+a. Low gross weight and aft center of gravity.
+b. High thrust.
+c. Autopilot not engaged.
+d. All the answers are correct.
+m: d
+184. Conditions for speed trim system are:
+a. Airspeed between 100KIAS and Mach0.68.
+b. 10 seconds afte takeoff.
+c. 5 seconds following release of the trim switches.
+d. All of the answers are correct.
+m: d
+185. Conditions for speed trim operations are:
+a. N1 above 60%.
+b. Autopilot engaged.
+c. Sensing of trim requirement.
+d. All of the answers are correct.
+m: d
